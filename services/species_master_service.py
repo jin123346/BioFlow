@@ -1,10 +1,10 @@
 """SQLite-backed species reference with atomic Excel import and indexed lookup."""
 from contextlib import closing
 from datetime import datetime
-import json, os, shutil, sqlite3
+import hashlib, json, os, shutil, sqlite3
 from pathlib import Path
 import pandas as pd
-from config.paths import HISTORY_DIR, LOCAL_VERSION_FILE_PATH, LOCAL_VERSION_HISTORY_FILE_PATH, MASTER_DB_PATH, MASTER_DIR
+from config.paths import DATA_DIR, HISTORY_DIR, LOCAL_VERSION_FILE_PATH, LOCAL_VERSION_HISTORY_FILE_PATH, MASTER_DB_PATH, MASTER_DIR
 from utils.text_utils import normalize_text
 
 SCHEMA_VERSION = 1
@@ -126,6 +126,34 @@ class SpeciesMasterService:
         except Exception: history = []
         history.append(version_data); LOCAL_VERSION_HISTORY_FILE_PATH.write_text(json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8")
         return {"master_path": str(self.path), "backup_path": str(backup or ""), "version_path": str(LOCAL_VERSION_FILE_PATH)}
+
+    def prepare_github_update(self, manifest_path=None, version=None):
+        """Validate the active DB and write the GitHub distribution manifest."""
+        row_count = self.validate_database()
+        digest = hashlib.sha256(self.path.read_bytes()).hexdigest()
+        manifest = {
+            "version": version or datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "species_file": self.path.name,
+            "species_schema_version": SCHEMA_VERSION,
+            "species_rows": row_count,
+            "species_sha256": digest,
+        }
+        target = Path(manifest_path) if manifest_path is not None else DATA_DIR / "version.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        temporary = target.with_name(f"{target.name}.tmp")
+        try:
+            temporary.write_text(
+                json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            os.replace(temporary, target)
+        finally:
+            temporary.unlink(missing_ok=True)
+        return {
+            "database_path": str(self.path),
+            "manifest_path": str(target),
+            "manifest": manifest,
+        }
 
     def load_last_master(self):
         with closing(self.connect()) as db: return pd.read_sql_query("SELECT * FROM species ORDER BY _row", db).drop(columns=["_row"])

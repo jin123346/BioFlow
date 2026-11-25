@@ -1,4 +1,5 @@
 import hashlib
+import json
 import sqlite3
 from pathlib import Path
 
@@ -64,3 +65,23 @@ def test_duplicate_real_species_id_is_rejected_but_zero_is_allowed(tmp_path):
     zeros["종고유ID"] = "0"
     service.build_database(zeros, service.path)
     assert service.validate_database() == 2
+
+
+def test_prepare_github_update_writes_valid_distribution_manifest(tmp_path):
+    database = tmp_path / "species_master.sqlite"
+    manifest_path = tmp_path / "version.json"
+    service = SpeciesMasterService(database)
+    service.build_database(frame(), database)
+
+    result = service.prepare_github_update(
+        manifest_path=manifest_path,
+        version="2026-11-25 16:00:00",
+    )
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert manifest == result["manifest"]
+    assert manifest["version"] == "2026-11-25 16:00:00"
+    assert manifest["species_file"] == "species_master.sqlite"
+    assert manifest["species_schema_version"] == 1
+    assert manifest["species_rows"] == 1
+    assert manifest["species_sha256"] == hashlib.sha256(database.read_bytes()).hexdigest()

@@ -107,6 +107,9 @@ class SpeciesMasterTab(QWidget):
         self.save_button = QPushButton("로컬 저장")
         self.save_button.clicked.connect(self.save_master_to_local)
         action_layout.addWidget(self.save_button)
+        self.prepare_github_button = QPushButton("GitHub 업데이트 준비")
+        self.prepare_github_button.clicked.connect(self.prepare_github_update)
+        action_layout.addWidget(self.prepare_github_button)
         action_layout.addStretch()
         main_layout.addLayout(action_layout)
 
@@ -347,6 +350,34 @@ class SpeciesMasterTab(QWidget):
             self.master_changed.emit(None)
         except Exception as e:
             self.append_log(f"로컬 저장 실패 : {str(e)}")
+
+    def prepare_github_update(self):
+        try:
+            result = self.master_service.prepare_github_update()
+            manifest = result["manifest"]
+            self.append_log(
+                f"GitHub 업데이트 준비 완료 : {manifest['species_rows']:,}건, "
+                f"SHA-256 {manifest['species_sha256']}"
+            )
+            self.append_log(f"업로드할 종정보 DB : {result['database_path']}")
+            self.append_log(f"업로드할 버전 파일 : {result['manifest_path']}")
+            self.status_label.setText("GitHub 업데이트 준비 완료")
+            self.status_label.setStyleSheet("color: green;")
+            self.refresh_version_info_label()
+            QMessageBox.information(
+                self,
+                "GitHub 업데이트 준비 완료",
+                "아래 두 파일을 같은 커밋으로 GitHub에 올려 주세요.\n\n"
+                f"종정보 DB\n{result['database_path']}\n\n"
+                f"버전 파일\n{result['manifest_path']}\n\n"
+                f"종정보 행 수: {manifest['species_rows']:,}건\n"
+                f"데이터 버전: {manifest['version']}",
+            )
+        except Exception as e:
+            self.status_label.setText("GitHub 업데이트 준비 실패")
+            self.status_label.setStyleSheet("color: red;")
+            self.append_log(f"GitHub 업데이트 준비 실패 : {str(e)}")
+            QMessageBox.warning(self, "GitHub 업데이트 준비 실패", str(e))
 
     def refresh_version_info_label(self):
         # data/version.json: GitHub 기준 데이터 버전(자동 업데이트 확인용)과 비교하는 값

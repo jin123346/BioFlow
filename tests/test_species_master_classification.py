@@ -61,3 +61,31 @@ def test_species_master_page_has_lazy_classification_tab():
         finally:
             widget.close()
             app.processEvents()
+
+
+def test_species_master_page_prepares_github_update_from_button(tmp_path):
+    app = QApplication.instance() or QApplication([])
+    result = {
+        "database_path": str(tmp_path / "species_master.sqlite"),
+        "manifest_path": str(tmp_path / "version.json"),
+        "manifest": {
+            "version": "2026-11-25 16:00:00",
+            "species_rows": 45592,
+            "species_sha256": "abc123",
+        },
+    }
+    with patch("ui.tabs.species_master_tab.QTimer.singleShot"), \
+         patch("ui.tabs.species_master_tab.QMessageBox.information") as information, \
+         patch.object(SpeciesMasterTab, "refresh_version_info_label"), \
+         patch("services.species_master_service.SpeciesMasterService.prepare_github_update", return_value=result) as prepare:
+        widget = SpeciesMasterTab()
+        try:
+            assert widget.prepare_github_button.text() == "GitHub 업데이트 준비"
+            widget.prepare_github_button.click()
+            prepare.assert_called_once_with()
+            information.assert_called_once()
+            assert widget.status_label.text() == "GitHub 업데이트 준비 완료"
+            assert "45,592건" in widget.log_text.toPlainText()
+        finally:
+            widget.close()
+            app.processEvents()
