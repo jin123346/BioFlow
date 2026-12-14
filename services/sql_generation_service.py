@@ -50,7 +50,13 @@ def apply_image_sequence_rule(profile):
         profile["key"] = expected["key"]
         if not profile.get("nas_template"):
             profile["nas_template"] = expected["nas_template"]
-        profile.update(sequence_mode="fixed", sequence_value="1", sequence_confirmed=True)
+        profile.update(
+            sequence_mode="fixed" if profile["kind"] == "specimen_image" else "increment_per_key",
+            sequence_value="1",
+            sequence_confirmed=True,
+        )
+        if profile["kind"] == "observation_image":
+            profile.update(value_codes=["01", "03"], use_codes_confirmed=True)
         for column in profile["columns"]:
             if column["name"] == old_key:
                 column.update(name=expected["key"], type="VARCHAR2", aliases=expected["columns"][0]["aliases"])
@@ -59,6 +65,9 @@ def apply_image_sequence_rule(profile):
             if column["name"] == "IMAGE_SEQ":
                 column.update(source=None, constant="1", type="CHAR", length=1, required=True,
                               computed="sequence", folder_lookup=False, filename_extension="")
+            if column["name"] == "IMAGE_TPCD" and profile["kind"] == "observation_image":
+                column.update(source=None, constant="03", required=True, computed=None,
+                              folder_lookup=False, filename_extension="")
     if profile["kind"] in ("observation_video", "observation_sound"):
         profile.update(use_codes=["Y"], use_codes_confirmed=True)
         use_column = "LVBNG_MVPCT_USE_YN" if profile["kind"] == "observation_video" else "LVBNG_SOUND_USE_YN"
@@ -318,33 +327,58 @@ def generate_sql(sheet, profile):
     file_index = None
     if any(column.get("folder_lookup") for column in profile["columns"]):
         file_index = MediaFileIndex(profile.get("media_lookup_dir"), profile.get("lookup_recursive", True), profile.get("lookup_skip_previews", True))
+    work_rows = [(excel_row, row, {}) for excel_row, row in sheet.rows]
+    expanded_observation_images = False
+    if profile["kind"] == "observation_image" and file_index is not None:
+        lookup_columns = [column for column in profile["columns"] if column.get("folder_lookup")]
+        primary_lookup = next((column for column in lookup_columns if column["name"] == "STORE_FILE_NM"), None)
+        if primary_lookup is not None:
+            expanded = []
+            for excel_row, row in sheet.rows:
+                try:
+                    paths = file_index.image_filepaths(row.get(profile.get("database_number_column")), primary_lookup)
+                except ValueError as exc:
+                    expanded.append((excel_row, row, {"__lookup_error__": str(exc)}))
+                    continue
+                expanded_observation_images = expanded_observation_images or len(paths) > 1
+                for path in paths:
+                    expanded.append((excel_row, row, {column["name"]: path.name for column in lookup_columns}))
+            work_rows = expanded
+
     results, duplicates = [], defaultdict(list)
-    for excel_row, row in sheet.rows:
+    observation_image_counts = defaultdict(int)
+    for excel_row, row, file_overrides in work_rows:
         status, reason = filter_row(row, profile)
         result = SQLResult(excel_row, status, error=f"엑셀 {excel_row}행: {reason}" if reason else "")
         results.append(result)
         if status != "SUCCESS":
             continue
-        errors, expressions, raw = [], {}, {}
+        errors, expressions, raw, mapping_failed = [], {}, {}, set()
         if not profile.get("schema_confirmed"):
             errors.append("매핑 화면 하단의 ‘실제 DB 스키마의 컬럼 타입·최대 길이·필수값·연결 키를 확인했습니다’를 확인해 주세요.")
         if not profile.get("sequence_confirmed"):
             errors.append("SEQ 채번 규칙 확인이 필요합니다.")
         mode = profile.get("sequence_mode")
-        if mode not in ("fixed", "max_per_key", "source"):
+        if mode not in ("fixed", "max_per_key", "source", "increment_per_key"):
             errors.append("지원되는 SEQ 규칙을 선택해 주세요.")
         for col in profile["columns"]:
             try:
-                if col["name"] == sequence and mode in ("fixed", "max_per_key"):
+                if col["name"] == sequence and mode in ("fixed", "max_per_key", "increment_per_key"):
                     continue
                 if col.get("folder_lookup"):
                     if col["name"] not in FILENAME_COLUMNS:
                         raise ValueError("폴더 파일명 매칭은 파일명 컬럼에서만 사용할 수 있습니다.")
-                    raw[col["name"]] = file_index.filename(row.get(profile.get("database_number_column")), profile["kind"], col)
+                    if file_overrides.get("__lookup_error__"):
+                        raise ValueError(file_overrides["__lookup_error__"])
+                    raw[col["name"]] = file_overrides.get(col["name"]) or file_index.filename(
+                        row.get(profile.get("database_number_column")), profile["kind"], col
+                    )
                 else:
                     raw[col["name"]] = mapped_value(col, row)
             except ValueError as exc:
-                errors.append(str(exc))
+                mapping_failed.add(col["name"])
+                detail = str(exc)
+                errors.append(detail if detail.startswith(f"{col['name']}:") else f"{col['name']}: {detail}")
         try:
             result.key = normalize_text(raw.get(key)) if "image" in profile["kind"] else number(raw.get(key), True) or ""
             if not result.key:
@@ -359,6 +393,10 @@ def generate_sql(sheet, profile):
             raw[sequence] = profile.get("sequence_value")
         elif mode == "max_per_key":
             expressions[sequence] = f"NVL(MAX({sequence}), 0) + 1"
+        elif mode == "increment_per_key":
+            ordinal = observation_image_counts[result.key] + 1
+            raw[sequence] = str(ordinal)
+            raw["IMAGE_TPCD"] = "03" if ordinal == 1 else "01"
         if profile["kind"] == "observation_video":
             for field, name_column in (
                 ("LVBNG_MVPCT_SUBJC_KOR", "vernacular_name_column"),
@@ -386,6 +424,8 @@ def generate_sql(sheet, profile):
                 raw[field] = description if description.endswith(marker) else description + marker
         for col in profile["columns"]:
             name = col["name"]
+            if name in mapping_failed:
+                continue
             if col.get("computed") == "null":
                 if col.get("required"):
                     errors.append(f"{name}: NULL 고정 항목을 필수값으로 설정할 수 없습니다.")
@@ -417,7 +457,7 @@ def generate_sql(sheet, profile):
         result.filename = normalize_text(raw.get(filename_field))
         if result.key and result.filename:
             duplicates[("file", result.key, result.filename)].append(result)
-        if mode in ("fixed", "source"):
+        if mode in ("fixed", "source", "increment_per_key"):
             try:
                 result.sequence = number(raw.get(sequence), True) or ""
                 if result.key and result.sequence:
@@ -431,6 +471,8 @@ def generate_sql(sheet, profile):
                 result.sql = f"INSERT INTO {table} ({columns}) SELECT {values} FROM {table} WHERE {key} = {result.key};"
             else:
                 result.sql = f"INSERT INTO {table} ({columns}) VALUES ({values});"
+            if mode == "increment_per_key":
+                observation_image_counts[result.key] = int(result.sequence)
             if len(result.sql) > 32767:
                 errors.append("INSERT SQL이 XLSX 셀 최대 문자 수(32767자)를 초과합니다.")
         if errors:
@@ -443,4 +485,32 @@ def generate_sql(sheet, profile):
             for result in members:
                 result.status, result.sql = "ERROR", ""
                 result.error = (result.error + "; " if result.error else f"엑셀 {result.excel_row}행: ") + f"{reason} (행 {rows})"
+    if expanded_observation_images:
+        grouped = defaultdict(list)
+        for result in results:
+            grouped[result.excel_row].append(result)
+        collapsed = []
+        for excel_row, _row in sheet.rows:
+            members = grouped[excel_row]
+            errors = [member.error for member in members if member.status == "ERROR"]
+            if errors:
+                collapsed.append(SQLResult(excel_row, "ERROR", error="; ".join(dict.fromkeys(errors))))
+                continue
+            successful = [member for member in members if member.status == "SUCCESS"]
+            if successful:
+                sql = "\n".join(member.sql for member in successful)
+                if len(sql) > 32767:
+                    collapsed.append(SQLResult(
+                        excel_row, "ERROR", error=f"엑셀 {excel_row}행: 여러 이미지의 INSERT SQL이 XLSX 셀 최대 문자 수를 초과합니다."
+                    ))
+                else:
+                    collapsed.append(SQLResult(
+                        excel_row, "SUCCESS", sql=sql,
+                        key=successful[0].key,
+                        filename=", ".join(member.filename for member in successful),
+                        sequence=", ".join(member.sequence for member in successful),
+                    ))
+                continue
+            collapsed.append(members[0] if members else SQLResult(excel_row, "SKIP"))
+        return collapsed
     return results

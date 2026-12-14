@@ -115,7 +115,7 @@ class SQLGenerationTests(unittest.TestCase):
         self.assertNotIn("FILE_STORE_CRSE: 필수값 누락", result.error)
         self.assertNotIn("IMAGE_SEQ:", result.error)
 
-    def test_image_sequence_one_overrides_stale_settings_and_excel_mapping(self):
+    def test_image_sequence_rules_override_stale_settings_and_excel_mapping(self):
         for kind in ("observation_image", "specimen_image"):
             for mode in ("source", "max_per_key", "fixed"):
                 with self.subTest(kind=kind, mode=mode):
@@ -131,7 +131,8 @@ class SQLGenerationTests(unittest.TestCase):
                     self.assertEqual(values[1].strip(), "'1'")
                     self.assertEqual(profile["sequence_value"], "99")
                     mapped = auto_map_profile(profile, row)
-                    self.assertEqual(mapped["sequence_mode"], "fixed")
+                    expected_mode = "increment_per_key" if kind == "observation_image" else "fixed"
+                    self.assertEqual(mapped["sequence_mode"], expected_mode)
                     self.assertEqual(mapped["sequence_value"], "1")
                     self.assertIsNone(seq["source"])
                     self.assertEqual(seq["type"], "CHAR")
@@ -217,12 +218,60 @@ class SQLGenerationTests(unittest.TestCase):
         self.assertEqual(result.status, "SUCCESS", result.error)
         self.assertIn("'manual.jpg'", result.sql)
 
-    def test_fixed_image_sequence_duplicates_mark_all_conflicting_rows(self):
+    def test_observation_images_increment_sequence_and_change_type_after_first(self):
         first = record("이미지")
-        second = record("이미지", 파일명="second.jpg")
-        results = generate_sql(sheet_of(first, second), profile_for("observation_image", first))
-        self.assertEqual([result.status for result in results], ["ERROR", "ERROR"])
-        self.assertTrue(all("SEQ 중복" in result.error for result in results))
+        second = record("이미지", 파일명="NSMK-OM-BI-260100001_1.jpg")
+        third = record("이미지", 관찰정보순번="8124", 파일명="other.jpg")
+        results = generate_sql(sheet_of(first, second, third), profile_for("observation_image", first))
+
+        self.assertEqual([result.status for result in results], ["SUCCESS", "SUCCESS", "SUCCESS"])
+        self.assertEqual([result.sequence for result in results], ["1", "2", "1"])
+        self.assertIn("VALUES ('8123', '1', '03',", results[0].sql)
+        self.assertIn("VALUES ('8123', '2', '01',", results[1].sql)
+        self.assertIn("VALUES ('8124', '1', '03',", results[2].sql)
+
+    def test_observation_image_folder_expands_db_number_suffix_files(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ("NSMK-OM-BI-260100001.jpg", "NSMK-OM-BI-260100001_1.jpg", "NSMK-OM-BI-260100001_2.jpg"):
+                (root / name).write_bytes(b"image")
+            row = record("이미지")
+            profile = profile_for("observation_image", row)
+            profile.update(media_lookup_dir=str(root), lookup_recursive=False)
+            store = next(column for column in profile["columns"] if column["name"] == "STORE_FILE_NM")
+            store.update(folder_lookup=True, source=None)
+
+            result = generate_sql(sheet_of(row), profile)[0]
+
+            self.assertEqual(result.status, "SUCCESS", result.error)
+            self.assertEqual(result.sequence, "1, 2, 3")
+            self.assertEqual(result.sql.count("INSERT INTO TB_SBD_OBSRV_IMAGE_INFO"), 3)
+            self.assertIn("'NSMK-OM-BI-260100001.jpg'", result.sql)
+            self.assertIn("'NSMK-OM-BI-260100001_1.jpg'", result.sql)
+            self.assertIn("'NSMK-OM-BI-260100001_2.jpg'", result.sql)
+            self.assertIn("VALUES ('8123', '1', '03',", result.sql)
+            self.assertIn("VALUES ('8123', '2', '01',", result.sql)
+            self.assertIn("VALUES ('8123', '3', '01',", result.sql)
+
+    def test_observation_image_folder_accepts_suffix_file_without_base_file(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ("NSMK-OM-BI-260100001_1.jpg", "NSMK-OM-BI-260100001_2.jpg"):
+                (root / name).write_bytes(b"image")
+            row = record("이미지")
+            profile = profile_for("observation_image", row)
+            profile.update(media_lookup_dir=str(root), lookup_recursive=False)
+            store = next(column for column in profile["columns"] if column["name"] == "STORE_FILE_NM")
+            store.update(folder_lookup=True, source=None)
+
+            result = generate_sql(sheet_of(row), profile)[0]
+
+            self.assertEqual(result.status, "SUCCESS", result.error)
+            self.assertEqual(result.sequence, "1, 2")
+            self.assertIn("'NSMK-OM-BI-260100001_1.jpg'", result.sql)
+            self.assertIn("'NSMK-OM-BI-260100001_2.jpg'", result.sql)
+            self.assertIn("VALUES ('8123', '1', '03',", result.sql)
+            self.assertIn("VALUES ('8123', '2', '01',", result.sql)
 
     def test_video_same_species_multiple_files_allow_sequential_max(self):
         first = record()

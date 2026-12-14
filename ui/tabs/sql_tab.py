@@ -15,7 +15,7 @@ from PySide6.QtWidgets import (
 from config.paths import SETTINGS_DIR
 from config.sql_media_profiles import PROFILES, default_profile
 from services.sql_excel_service import ExcelSource, export_sql_review
-from services.sql_generation_service import auto_map_profile, generate_sql
+from services.sql_generation_service import apply_image_sequence_rule, auto_map_profile, generate_sql
 from ui.widgets.recent_file_dialog import RecentFileDialog as QFileDialog
 from ui.widgets.sql_mapping_dialog import SQLMappingDialog
 
@@ -42,6 +42,14 @@ class SqlTab(QWidget):
             self.saved_profiles = saved if isinstance(saved, dict) else {}
         except (OSError, ValueError):
             self.saved_profiles = {}
+        # 구버전에서 저장된 표본 이미지 테이블명 등 스키마 고정값은 설정을 읽는
+        # 즉시 현재 프로필로 교정한다. SQL 생성 직전 교정에만 의존하지 않는다.
+        for kind, profile in list(self.saved_profiles.items()):
+            if kind in PROFILES and isinstance(profile, dict):
+                try:
+                    self.saved_profiles[kind] = apply_image_sequence_rule(profile)
+                except (KeyError, TypeError, ValueError):
+                    self.saved_profiles.pop(kind, None)
         layout = QVBoxLayout(self)
         layout.addWidget(QLabel("NARIS 미디어 INSERT SQL 생성"))
         row = QHBoxLayout()

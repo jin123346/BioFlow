@@ -98,6 +98,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Poduromorpha > Neanuridae"
   },
   {
+    "clssc_sstem_info_id": "15",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 톡토기목 > 혹무늬톡토기과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Poduromorpha > Necrosiidae"
+  },
+  {
     "clssc_sstem_info_id": "16",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -588,6 +595,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Plecoptera > Pteronarcidae"
   },
   {
+    "clssc_sstem_info_id": "87",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 강도래목 > 꼬마강도래과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Plecoptera > Pteronarcidae"
+  },
+  {
     "clssc_sstem_info_id": "88",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -679,6 +693,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Siphonaptera > Leptopsyllidae"
   },
   {
+    "clssc_sstem_info_id": "101",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 벼룩목 > 장님쥐벼룩과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Siphonaptera > Lestidae"
+  },
+  {
     "clssc_sstem_info_id": "102",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -747,6 +768,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 날도래목 > 둥근얼굴날도래과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Trichoptera > Brachyceridae"
+  },
+  {
+    "clssc_sstem_info_id": "112",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 날도래목 > 채다리날도래과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Trichoptera > Calamoceratidae"
   },
   {
     "clssc_sstem_info_id": "113",
@@ -1393,6 +1421,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Hemiptera > Lygaeidae"
   },
   {
+    "clssc_sstem_info_id": "205",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 노린재목 > 국명미정",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Hemiptera > Lygaeidae"
+  },
+  {
     "clssc_sstem_info_id": "206",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -1611,6 +1646,13 @@
   },
   {
     "clssc_sstem_info_id": "237",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 벌목 > 는쟁이벌과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Hymenoptera > Ampulicidae"
+  },
+  {
+    "clssc_sstem_info_id": "238",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 벌목 > 는쟁이벌과",
@@ -2065,6 +2107,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Neuroptera > Ascalaphidae"
   },
   {
+    "clssc_sstem_info_id": "303",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 풀잠자리목 > 뿔잠자리과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Neuroptera > Ascalaphidae"
+  },
+  {
     "clssc_sstem_info_id": "304",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -2154,6 +2203,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 딱정벌레목 > 깃털벌레과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Coleoptera > Ptilodactylidae"
+  },
+  {
+    "clssc_sstem_info_id": "317",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 딱정벌레목 > 빗살수염벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Coleoptera > Anobiidae"
   },
   {
     "clssc_sstem_info_id": "318",
@@ -2350,6 +2406,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 딱정벌레목 > 바구미과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Coleoptera > Curculionidae"
+  },
+  {
+    "clssc_sstem_info_id": "349",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 딱정벌레목 > 소바구미과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Coleoptera > Anthribidae"
   },
   {
     "clssc_sstem_info_id": "350",
@@ -2742,6 +2805,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 딱정벌레목 > 소똥구리과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Coleoptera > Scarabaeidae"
+  },
+  {
+    "clssc_sstem_info_id": "406",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 딱정벌레목 > 소똥구리붙이과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Coleoptera > Aegialiidae"
   },
   {
     "clssc_sstem_info_id": "407",
@@ -3199,6 +3269,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Pallopteridae"
   },
   {
+    "clssc_sstem_info_id": "472",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 불청객파리과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Milichiidae"
+  },
+  {
     "clssc_sstem_info_id": "473",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -3304,6 +3381,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Neriidae"
   },
   {
+    "clssc_sstem_info_id": "488",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 국명미정",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Lonchaeidae"
+  },
+  {
     "clssc_sstem_info_id": "489",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -3323,6 +3407,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 별모기과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Dixidae"
+  },
+  {
+    "clssc_sstem_info_id": "492",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 장구등에과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Pipunculidae"
   },
   {
     "clssc_sstem_info_id": "493",
@@ -3430,6 +3521,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Stathmopodidae"
   },
   {
+    "clssc_sstem_info_id": "508",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 독나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Lymantriidae"
+  },
+  {
     "clssc_sstem_info_id": "509",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -3472,6 +3570,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Crambinae"
   },
   {
+    "clssc_sstem_info_id": "515",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 포충나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Pyralidae"
+  },
+  {
     "clssc_sstem_info_id": "516",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -3484,6 +3589,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 미나리좀나방과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Epermenoidea"
+  },
+  {
+    "clssc_sstem_info_id": "518",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 뭉뚝날개나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Choreutidae"
   },
   {
     "clssc_sstem_info_id": "519",
@@ -3584,6 +3696,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Lecithoceridae"
   },
   {
+    "clssc_sstem_info_id": "533",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 남방뿔나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Lecithoceridae"
+  },
+  {
     "clssc_sstem_info_id": "534",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -3645,6 +3764,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 쐐기나방과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Limacodidae"
+  },
+  {
+    "clssc_sstem_info_id": "543",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 애기나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Ctenuchidae"
   },
   {
     "clssc_sstem_info_id": "544",
@@ -3813,6 +3939,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 풀굴나방과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Elachistidae"
+  },
+  {
+    "clssc_sstem_info_id": "568",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 북방원뿔나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Deuterogoniinae"
   },
   {
     "clssc_sstem_info_id": "569",
@@ -4467,6 +4600,13 @@
   },
   {
     "clssc_sstem_info_id": "663",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 차나무목 > 물레나물과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Theales > Clusiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "664",
     "taxon_phlm_sn": "31",
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 차나무목 > 물레나물과",
@@ -5173,6 +5313,13 @@
     "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae"
   },
   {
+    "clssc_sstem_info_id": "765",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 국명미정 > 마디풀과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Polygonales > Polygonaceae"
+  },
+  {
     "clssc_sstem_info_id": "766",
     "taxon_phlm_sn": "31",
     "taxon_kingdom_sn": "2",
@@ -5460,6 +5607,13 @@
     "taxonomy_latin": "Chromista > Bacillariophyta > Bacillariophyceae > Naviculales > Naviculaceae"
   },
   {
+    "clssc_sstem_info_id": "807",
+    "taxon_phlm_sn": "37",
+    "taxon_kingdom_sn": "693",
+    "taxonomy_name": "유색조식물계 > 규조식물문 > 규조강 > 우상규조목 > 쪽배돌말과",
+    "taxonomy_latin": "Chromista > Bacillariophyta > Bacillariophyceae > Pennales > Naviculaceae"
+  },
+  {
     "clssc_sstem_info_id": "808",
     "taxon_phlm_sn": "37",
     "taxon_kingdom_sn": "693",
@@ -5488,6 +5642,13 @@
     "taxonomy_latin": "Chromista > Bacillariophyta > Bacillariophyceae > Bacillariales > Bacillariaceae"
   },
   {
+    "clssc_sstem_info_id": "812",
+    "taxon_phlm_sn": "37",
+    "taxon_kingdom_sn": "693",
+    "taxonomy_name": "유색조식물계 > 규조식물문 > 규조강 > 중심규조목 > 반원반돌말과",
+    "taxonomy_latin": "Chromista > Bacillariophyta > Bacillariophyceae > Centrales > Hemidiscaceae"
+  },
+  {
     "clssc_sstem_info_id": "813",
     "taxon_phlm_sn": "37",
     "taxon_kingdom_sn": "693",
@@ -5514,6 +5675,13 @@
     "taxon_kingdom_sn": "693",
     "taxonomy_name": "유색조식물계 > 규조식물문 > 국명미지정 > 국명미지정 > 옥대돌말과",
     "taxonomy_latin": "Chromista > Bacillariophyta > Mediophyceae > Cymatosirales > Cymatosiraceae"
+  },
+  {
+    "clssc_sstem_info_id": "817",
+    "taxon_phlm_sn": "37",
+    "taxon_kingdom_sn": "693",
+    "taxonomy_name": "유색조식물계 > 규조식물문 > 규조강 > 중심규조목 > 국명미지정",
+    "taxonomy_latin": "Chromista > Bacillariophyta > Bacillariophyceae > Centrales > Biddulphiaceae"
   },
   {
     "clssc_sstem_info_id": "818",
@@ -5563,6 +5731,13 @@
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 돌말식물아문 > 윷돌말강 > 국명미지정 > 땅콩돌말과",
     "taxonomy_latin": "Plantae > Bacillariophytina > Bacillariophyceae > Achnanthales > Achnanthaceae"
+  },
+  {
+    "clssc_sstem_info_id": "825",
+    "taxon_phlm_sn": "37",
+    "taxon_kingdom_sn": "693",
+    "taxonomy_name": "유색조식물계 > 규조식물문 > 규조강 > 중심규조목 > 체돌말과",
+    "taxonomy_latin": "Chromista > Bacillariophyta > Bacillariophyceae > Centrales > Coscinodiscaceae"
   },
   {
     "clssc_sstem_info_id": "826",
@@ -5719,6 +5894,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Bolbitiaceae"
   },
   {
+    "clssc_sstem_info_id": "848",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 그물버섯목 > 그물버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Boletaceae"
+  },
+  {
     "clssc_sstem_info_id": "849",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -5866,11 +6048,25 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Hymenochaetales > Schizoporaceae"
   },
   {
+    "clssc_sstem_info_id": "870",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 고약버섯목 > 고약버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Corticiales > Corticiaceae"
+  },
+  {
     "clssc_sstem_info_id": "871",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 구멍장이버섯목 > 국명미지정",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Polyporales > Hygrophoropsidaceae"
+  },
+  {
+    "clssc_sstem_info_id": "872",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Incertae Sedis > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "873",
@@ -6090,6 +6286,13 @@
     "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Hyaloscyphaceae"
   },
   {
+    "clssc_sstem_info_id": "904",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "905",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6109,6 +6312,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 살갗버섯과",
     "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Dermateaceae"
+  },
+  {
+    "clssc_sstem_info_id": "908",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Hemiphacidiaceae"
   },
   {
     "clssc_sstem_info_id": "909",
@@ -6188,6 +6398,34 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Pterulaceae"
   },
   {
+    "clssc_sstem_info_id": "920",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 무당버섯목 > 솔방울털버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Russulales > Auriscalpiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "921",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 무당버섯목 > 꽃구름버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Russulales > Stereaceae"
+  },
+  {
+    "clssc_sstem_info_id": "922",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 소나무비늘버섯목 > 좀구멍버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Hymenochaetales > Schizoporaceae"
+  },
+  {
+    "clssc_sstem_info_id": "923",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 구멍장이버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Polyporales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "924",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -6230,6 +6468,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Polyporales > Sparassidaceae"
   },
   {
+    "clssc_sstem_info_id": "930",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 사마귀버섯목 > 사마귀버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Thelephorales > Thelephoraceae"
+  },
+  {
     "clssc_sstem_info_id": "931",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -6242,6 +6487,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 치마버섯과",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Schizophyllaceae"
+  },
+  {
+    "clssc_sstem_info_id": "933",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 소혀버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Fistulinaceae"
   },
   {
     "clssc_sstem_info_id": "934",
@@ -6265,6 +6517,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Mycenaceae"
   },
   {
+    "clssc_sstem_info_id": "937",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 만가닥버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Lyophyllaceae"
+  },
+  {
     "clssc_sstem_info_id": "938",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -6273,6 +6532,20 @@
   },
   {
     "clssc_sstem_info_id": "939",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 벚꽃버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Hygrophoraceae"
+  },
+  {
+    "clssc_sstem_info_id": "940",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 뽕나무버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Physalacriaceae"
+  },
+  {
+    "clssc_sstem_info_id": "941",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 벚꽃버섯과",
@@ -6291,6 +6564,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 눈물버섯과",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Psathyrellaceae"
+  },
+  {
+    "clssc_sstem_info_id": "944",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 땀버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Inocybaceae"
   },
   {
     "clssc_sstem_info_id": "945",
@@ -6321,6 +6601,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Paxillaceae"
   },
   {
+    "clssc_sstem_info_id": "949",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 그물버섯목 > 꾀꼬리큰버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Hygrophoropsidaceae"
+  },
+  {
     "clssc_sstem_info_id": "950",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -6349,6 +6636,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Sclerodermataceae"
   },
   {
+    "clssc_sstem_info_id": "954",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 국명미지정 > 말뚝버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Phallales > Phallaceae"
+  },
+  {
     "clssc_sstem_info_id": "955",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -6370,11 +6664,25 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Geastrales > Geastraceae"
   },
   {
+    "clssc_sstem_info_id": "958",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 말뚝버섯목 > 말뚝버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Phallales > Phallaceae"
+  },
+  {
     "clssc_sstem_info_id": "959",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 말불버섯과",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Lycoperdaceae"
+  },
+  {
+    "clssc_sstem_info_id": "960",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 국명미지정 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Saccharomycetes > Saccharomycetales > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "961",
@@ -6389,6 +6697,20 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 부들국수버섯과",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Typhulaceae"
+  },
+  {
+    "clssc_sstem_info_id": "963",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 그물버섯목 > 분칠버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Coniophoraceae"
+  },
+  {
+    "clssc_sstem_info_id": "964",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 그물버섯목 > 우단버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Paxillaceae"
   },
   {
     "clssc_sstem_info_id": "965",
@@ -6417,6 +6739,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 무당버섯목 > 뿌리버섯과",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Russulales > Bondarzewiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "969",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 국명미지정 > 껍질고약버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Incertae Sedis > Peniophoraceae"
   },
   {
     "clssc_sstem_info_id": "970",
@@ -6468,6 +6797,20 @@
     "taxonomy_latin": "Fungi > Ascomycota > Eurotiomycetes > Eurotiales > Trichocomaceae"
   },
   {
+    "clssc_sstem_info_id": "977",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 국명미지정 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Incertae Sedis > Incertae Sedis > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "978",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Dermateaceae"
+  },
+  {
     "clssc_sstem_info_id": "979",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6496,6 +6839,13 @@
     "taxonomy_latin": "Fungi > Ascomycota > Pezizomycetes > Pezizales > Caloscyphaceae"
   },
   {
+    "clssc_sstem_info_id": "983",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 동충하초목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Hypocreales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "984",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6517,11 +6867,25 @@
     "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Gnomoniaceae"
   },
   {
+    "clssc_sstem_info_id": "987",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 오리나무버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "988",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 구멍공버섯목 > 구멍공버섯과",
     "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Sordariales > Lasiosphaeriaceae"
+  },
+  {
+    "clssc_sstem_info_id": "989",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 콩꼬투리버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Xylariales > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "990",
@@ -6531,11 +6895,32 @@
     "taxonomy_latin": "Fungi > Oomycota > Oomycetes > Saprolegniales > Saprolegniaceae"
   },
   {
+    "clssc_sstem_info_id": "991",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 맥각균과",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Hypocreales > Clavicipitaceae"
+  },
+  {
+    "clssc_sstem_info_id": "992",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Hypocreales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "993",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Acrospermales > Acrospermaceae"
+  },
+  {
+    "clssc_sstem_info_id": "994",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 녹균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Pucciniomycetes > Pucciniales > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "995",
@@ -6552,11 +6937,25 @@
     "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Pleosporales > Pleosporaceae"
   },
   {
+    "clssc_sstem_info_id": "997",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Sclerotiniaceae"
+  },
+  {
     "clssc_sstem_info_id": "998",
     "taxon_phlm_sn": "35",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 난균문 > 난균강 > 물곰팡이목 > 나선주머니균과",
     "taxonomy_latin": "Fungi > Oomycota > Oomycetes > Saprolegniales > Leptolegniaceae"
+  },
+  {
+    "clssc_sstem_info_id": "999",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Gnomoniaceae"
   },
   {
     "clssc_sstem_info_id": "1000",
@@ -6580,6 +6979,13 @@
     "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Incertae Sedis > Eremomycetaceae"
   },
   {
+    "clssc_sstem_info_id": "1003",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Pleosporales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "1004",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6592,6 +6998,20 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Dothideales > Dothioraceae"
+  },
+  {
+    "clssc_sstem_info_id": "1006",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 흰목이강 > 흰목이목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Tremellomycetes > Tremellales > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "1007",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 깜부기균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Ustilaginomycetes > Ustilaginales > Ustilaginaceae"
   },
   {
     "clssc_sstem_info_id": "1008",
@@ -6620,6 +7040,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 난균문 > 난균강 > 노균목 > 노균과",
     "taxonomy_latin": "Fungi > Oomycota > Oomycetes > Peronosporales > Peronosporaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1012",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Hypocreales > Nectriaceae"
   },
   {
     "clssc_sstem_info_id": "1013",
@@ -6671,6 +7098,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Pucciniomycetes > Pucciniales > Coleosporiaceae"
   },
   {
+    "clssc_sstem_info_id": "1020",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Hypocreales > Hypocreaceae"
+  },
+  {
     "clssc_sstem_info_id": "1021",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6704,6 +7138,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Schizoparmaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1026",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Pleosporales > Leptosphaeriaceae"
   },
   {
     "clssc_sstem_info_id": "1027",
@@ -6748,6 +7189,20 @@
     "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Valsaceae"
   },
   {
+    "clssc_sstem_info_id": "1033",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Xylariales > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "1034",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Diaporthaceae"
+  },
+  {
     "clssc_sstem_info_id": "1035",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6755,11 +7210,25 @@
     "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Pleosporales > Didymosphaeriaceae"
   },
   {
+    "clssc_sstem_info_id": "1036",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 주발버섯강 > 주발버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Pezizomycetes > Pezizales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "1037",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Xylariales > Amphisphaeriaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1038",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 수수깜부기강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Microbotryomycetes > Sporidiobolales > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "1039",
@@ -6797,6 +7266,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Exobasidiomycetes > Georgefischeriales > Eballistraceae"
   },
   {
+    "clssc_sstem_info_id": "1044",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 구멍장이버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Polyporales > Ganodermataceae"
+  },
+  {
     "clssc_sstem_info_id": "1045",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
@@ -6830,6 +7306,20 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 국명미지정 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Saccharomycetes > Saccharomycetales > Metschnikowiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1050",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Diaporthales > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "1051",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Incertae Sedis > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "1052",
@@ -6867,6 +7357,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Ustilaginomycetes > Urocystidiales > Glomosporiaceae"
   },
   {
+    "clssc_sstem_info_id": "1057",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Rhytismatales > Rhytismataceae"
+  },
+  {
     "clssc_sstem_info_id": "1058",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6879,6 +7376,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 녹균강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Basidiomycota > Pucciniomycetes > Pucciniales > Melampsoraceae"
+  },
+  {
+    "clssc_sstem_info_id": "1060",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 녹균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Pucciniomycetes > Incertae Sedis > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "1061",
@@ -6930,6 +7434,27 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Exobasidiomycetes > Tilletiales > Tilletiaceae"
   },
   {
+    "clssc_sstem_info_id": "1068",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Trichosphaeriales > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "1069",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Psathyrellaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1070",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Pleosporales > Montagnulaceae"
+  },
+  {
     "clssc_sstem_info_id": "1071",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -6937,11 +7462,32 @@
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Lecanorales > Parmeliaceae"
   },
   {
+    "clssc_sstem_info_id": "1072",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 꾀꼬리버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Cantharellales > Ceratobasidiaceae"
+  },
+  {
     "clssc_sstem_info_id": "1073",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 녹균강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Basidiomycota > Pucciniomycetes > Pucciniales > Phragmidiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1074",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Incertae Sedis > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "1075",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 입술버섯강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Incertae Sedis > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "1076",
@@ -6986,11 +7532,25 @@
     "taxonomy_latin": "Fungi > Zygomycota > Incertae Sedis > Mucorales > Rhizopodaceae"
   },
   {
+    "clssc_sstem_info_id": "1082",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Xylariales > Xylariaceae"
+  },
+  {
     "clssc_sstem_info_id": "1083",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Capnodiales > Schizothyriaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1084",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 녹균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Pucciniomycetes > Septobasidiales > Septobasidiaceae"
   },
   {
     "clssc_sstem_info_id": "1085",
@@ -7021,6 +7581,27 @@
     "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Microascales > Microascaceae"
   },
   {
+    "clssc_sstem_info_id": "1089",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Typhulaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1090",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 가지포자균과",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Incertae Sedis > Plectosphaerellaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1091",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 동충하초강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Sordariomycetes > Hypocreales > Cordycipitaceae"
+  },
+  {
     "clssc_sstem_info_id": "1092",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -7033,6 +7614,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 국명미지정 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Fungi > Ascomycota > Saccharomycetes > Saccharomycetales > Saccharomycodaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1094",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 떡병균강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Basidiomycota > Exobasidiomycetes > Microstromatales > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "1095",
@@ -7168,11 +7756,25 @@
     "taxonomy_latin": "Bacteria > Cyanobacteria > Cyanophyceae > Oscillatoriales > Oscillatoriaceae"
   },
   {
+    "clssc_sstem_info_id": "1114",
+    "taxon_phlm_sn": "38",
+    "taxon_kingdom_sn": "704",
+    "taxonomy_name": "박테리아 > 남조식물문 > 남조강 > 흔들말목 > 흔들말과",
+    "taxonomy_latin": "Bacteria > Cyanobacteria > Cyanophyceae > Oscillatoriales > Phormidiaceae"
+  },
+  {
     "clssc_sstem_info_id": "1115",
     "taxon_phlm_sn": "38",
     "taxon_kingdom_sn": "704",
     "taxonomy_name": "박테리아 > 남조식물문 > 남조강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Bacteria > Cyanobacteria > Cyanophyceae > Synechococcales > Pseudanabaenaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1116",
+    "taxon_phlm_sn": "38",
+    "taxon_kingdom_sn": "704",
+    "taxonomy_name": "박테리아 > 남조식물문 > 남조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Bacteria > Cyanobacteria > Cyanophyceae > Oscillatoriales > Pseudanabaenaceae"
   },
   {
     "clssc_sstem_info_id": "1117",
@@ -7194,6 +7796,13 @@
     "taxon_kingdom_sn": "704",
     "taxonomy_name": "박테리아 > 남조식물문 > 남조강 > 흔들말목 > 국명미지정",
     "taxonomy_latin": "Bacteria > Cyanobacteria > Cyanophyceae > Oscillatoriales > Borziaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1120",
+    "taxon_phlm_sn": "38",
+    "taxon_kingdom_sn": "704",
+    "taxonomy_name": "박테리아 > 남조식물문 > 남조강 > 흔들말목 > 국명미지정",
+    "taxonomy_latin": "Bacteria > Cyanobacteria > Cyanophyceae > Oscillatoriales > Schizothrichaceae"
   },
   {
     "clssc_sstem_info_id": "1121",
@@ -7406,6 +8015,13 @@
     "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Chlorococcales > Oocystaceae"
   },
   {
+    "clssc_sstem_info_id": "1151",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Chlorococcales > Chlorellaceae"
+  },
+  {
     "clssc_sstem_info_id": "1152",
     "taxon_phlm_sn": "39",
     "taxon_kingdom_sn": "2",
@@ -7418,6 +8034,13 @@
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Chlorococcales > Characiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1154",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Chlorococcales > Sphaeropleaceae"
   },
   {
     "clssc_sstem_info_id": "1155",
@@ -7490,6 +8113,20 @@
     "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Zygnematales > Closteriaceae"
   },
   {
+    "clssc_sstem_info_id": "1165",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Desmidiales > Desmidiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1166",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Sphaeropleales > Hydrodictyaceae"
+  },
+  {
     "clssc_sstem_info_id": "1167",
     "taxon_phlm_sn": "39",
     "taxon_kingdom_sn": "2",
@@ -7509,6 +8146,20 @@
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Klebsormidiales > Koliellaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1170",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Sphaeropleales > Scenedesmaceae"
+  },
+  {
+    "clssc_sstem_info_id": "1171",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 녹조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Plantae > Chlorophyta > Chlorophyceae > Chlorellales > Chlorellaceae"
   },
   {
     "clssc_sstem_info_id": "1172",
@@ -7607,6 +8258,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 해면동물문 > 보통해면강 > 딸기해면목 > 딸기해면과",
     "taxonomy_latin": "Animalia > Porifera > Demospongiae > Tethyida > Tethyidae"
+  },
+  {
+    "clssc_sstem_info_id": "1186",
+    "taxon_phlm_sn": "7",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 해면동물문 > 보통해면강 > 경해면목 > 딸기해면과",
+    "taxonomy_latin": "Animalia > Porifera > Demospongiae > Hadromerida > Tethyidae"
   },
   {
     "clssc_sstem_info_id": "1187",
@@ -7719,6 +8377,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 해면동물문 > 보통해면강 > 축해면목 > 털해면과",
     "taxonomy_latin": "Animalia > Porifera > Demospongiae > Axinellida > Raspailiidae"
+  },
+  {
+    "clssc_sstem_info_id": "1203",
+    "taxon_phlm_sn": "7",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 해면동물문 > 보통해면강 > 해변해면목 > 털해면과",
+    "taxonomy_latin": "Animalia > Porifera > Demospongiae > Halichondrida > Raspailidae"
   },
   {
     "clssc_sstem_info_id": "1204",
@@ -8148,6 +8813,13 @@
     "taxonomy_latin": "Animalia > Cnidaria > Scyphozoa > Semaeostomeae > Ulmaridae"
   },
   {
+    "clssc_sstem_info_id": "1265",
+    "taxon_phlm_sn": "8",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 자포동물문 > 해파리강 > 근구해파리목 > 근구해파리과",
+    "taxonomy_latin": "Animalia > Cnidaria > Scyphozoa > Rhizostomeae > Rhizostomatidae"
+  },
+  {
     "clssc_sstem_info_id": "1266",
     "taxon_phlm_sn": "8",
     "taxon_kingdom_sn": "1",
@@ -8517,6 +9189,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 복모동물 > 국명미지정 > 새앙쥐벌레목 > 새앙쥐벌레과",
     "taxonomy_latin": "Animalia > Gastrotricha > Not Assigned Class > Chaetonotida > Chaetonotidae"
+  },
+  {
+    "clssc_sstem_info_id": "1319",
+    "taxon_phlm_sn": "17",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 복모동물 > 국명미지정 > 국명미지정 > 등가시털배벌레과",
+    "taxonomy_latin": "Animalia > Gastrotricha > Not Assigned Class > Macrodasyida > Thaumastodermatidae"
   },
   {
     "clssc_sstem_info_id": "1320",
@@ -9100,6 +9779,13 @@
     "taxonomy_latin": "Animalia > Nematoda > Chromadorea > Rhabditida > Thelaziidae"
   },
   {
+    "clssc_sstem_info_id": "1403",
+    "taxon_phlm_sn": "20",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 선형동물문 > 쌍선충강 > 참선충목 > 환선충과(=주름선충과)",
+    "taxonomy_latin": "Animalia > Nematoda > Secernentea(=Phasmidia) > Tylenchida > Criconematidae"
+  },
+  {
     "clssc_sstem_info_id": "1404",
     "taxon_phlm_sn": "20",
     "taxon_kingdom_sn": "1",
@@ -9492,6 +10178,13 @@
     "taxonomy_latin": "Animalia > Platyhelminthes > Cestoda > Cyclophyllidea > Mesocestoididae"
   },
   {
+    "clssc_sstem_info_id": "1460",
+    "taxon_phlm_sn": "22",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 편형동물문 > 조충강 > 원엽조충목 > 중의조충과",
+    "taxonomy_latin": "Animalia > Platyhelminthes > Cestoda > Cyclophyllidea > Mesocestoididae"
+  },
+  {
     "clssc_sstem_info_id": "1461",
     "taxon_phlm_sn": "22",
     "taxon_kingdom_sn": "1",
@@ -9566,6 +10259,13 @@
     "taxon_phlm_sn": "23",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 태형동물문 > 나후강 > 순구목 > 단단이끼벌레과",
+    "taxonomy_latin": "Animalia > Bryozoa > Gymnolaemata > Cheilostomata > Calloporidae"
+  },
+  {
+    "clssc_sstem_info_id": "1472",
+    "taxon_phlm_sn": "23",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 태형동물문 > 나후강 > 순구목 > 국명미지정",
     "taxonomy_latin": "Animalia > Bryozoa > Gymnolaemata > Cheilostomata > Calloporidae"
   },
   {
@@ -9793,6 +10493,13 @@
     "taxonomy_latin": "Animalia > Bryozoa > Gymnolaemata > Cheilostomata > Lacernidae"
   },
   {
+    "clssc_sstem_info_id": "1505",
+    "taxon_phlm_sn": "23",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 태형동물문 > 나후강 > 순구목 > 국명미지정",
+    "taxonomy_latin": "Animalia > Bryozoa > Gymnolaemata > Cheilostomata > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "1506",
     "taxon_phlm_sn": "23",
     "taxon_kingdom_sn": "1",
@@ -9902,7 +10609,7 @@
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 국명미지정 > 두드럭배말과",
-    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Nacellida  > Lottiidae"
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Nacellida > Lottiidae"
   },
   {
     "clssc_sstem_info_id": "1522",
@@ -9931,6 +10638,20 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 국명미지정 > 삿갓조개과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Incertae Sedis > Patellidae"
+  },
+  {
+    "clssc_sstem_info_id": "1526",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 삿갓조개목 > 무새흰삿갓조개과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Patellogasstropoda > Lepetidae"
+  },
+  {
+    "clssc_sstem_info_id": "1527",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 삿갓조개목 > 두드럭배말과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Patellogasstropoda > Lottidae"
   },
   {
     "clssc_sstem_info_id": "1528",
@@ -9973,6 +10694,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 총알고둥목 > 총알고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Littorinimorpha > Littorinidae"
+  },
+  {
+    "clssc_sstem_info_id": "1534",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 총알고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Littorinidae"
   },
   {
     "clssc_sstem_info_id": "1535",
@@ -10353,6 +11081,13 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Aplysiida > Notarchidae"
   },
   {
+    "clssc_sstem_info_id": "1589",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 삿갓조개목 > 흰삿갓조개과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Archaeogastropoda > Acmaeidae"
+  },
+  {
     "clssc_sstem_info_id": "1590",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
@@ -10365,6 +11100,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 고리갈고둥목 > 굵은언덕고리고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Cycloneritida > Neritopsidae"
+  },
+  {
+    "clssc_sstem_info_id": "1592",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 삿갓조개목 > 애기삿갓조개과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Patellogasstropoda > Nacellidae"
   },
   {
     "clssc_sstem_info_id": "1593",
@@ -10421,6 +11163,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 국명미지정 > 왼돌이물달팽이과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Incertae Sedis > Physidae"
+  },
+  {
+    "clssc_sstem_info_id": "1601",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 기안목 > 또아리물달팽이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Basommatophora > Planorbidae"
   },
   {
     "clssc_sstem_info_id": "1602",
@@ -10500,6 +11249,20 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Littorinimorpha > Aclididae"
   },
   {
+    "clssc_sstem_info_id": "1613",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 실꾸리고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Epitoniidae"
+  },
+  {
+    "clssc_sstem_info_id": "1614",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 국명미지정",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Aclididae"
+  },
+  {
     "clssc_sstem_info_id": "1615",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
@@ -10507,11 +11270,32 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Littorinimorpha > Bursidae"
   },
   {
+    "clssc_sstem_info_id": "1616",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 갯고둥붙이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Cerithiopsidae"
+  },
+  {
     "clssc_sstem_info_id": "1617",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 총알고둥목 > 곤봉수염고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Littorinimorpha > Cymatiidae"
+  },
+  {
+    "clssc_sstem_info_id": "1618",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 이족목 > 좀나사고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Heteropoda > Eulimidae"
+  },
+  {
+    "clssc_sstem_info_id": "1619",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 이족목 > 구슬우렁이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Heteropoda > Naticidae"
   },
   {
     "clssc_sstem_info_id": "1620",
@@ -10535,6 +11319,13 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Mesogastropoda > Bithyniidae(=Bulimidae)"
   },
   {
+    "clssc_sstem_info_id": "1623",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 배고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Calyptraeidae"
+  },
+  {
     "clssc_sstem_info_id": "1624",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
@@ -10542,11 +11333,25 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Incertae Sedis > Cerithiidae"
   },
   {
+    "clssc_sstem_info_id": "1625",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 중복족목 > 짜부락고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Mesogastropoda > Cerithiidae"
+  },
+  {
     "clssc_sstem_info_id": "1626",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 총알고둥목 > 고깔고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Littorinimorpha > Hipponicidae"
+  },
+  {
+    "clssc_sstem_info_id": "1627",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 개오지과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Cypraeidae"
   },
   {
     "clssc_sstem_info_id": "1628",
@@ -10584,11 +11389,39 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Incertae Sedis > Litiopidae"
   },
   {
+    "clssc_sstem_info_id": "1633",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 중복족목 > 홀쭉이고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Mesogastropoda > Litiopidae"
+  },
+  {
+    "clssc_sstem_info_id": "1634",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 개오지붙이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Ovulidae"
+  },
+  {
+    "clssc_sstem_info_id": "1635",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 띠줄고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Triphoridae"
+  },
+  {
     "clssc_sstem_info_id": "1636",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 신복족목 > 순무조개과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Neogastropoda > Coralliophilidae"
+  },
+  {
+    "clssc_sstem_info_id": "1637",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 중복족목 > 다슬기과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Mesogastropoda > Pleuroceridae"
   },
   {
     "clssc_sstem_info_id": "1638",
@@ -10603,6 +11436,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 국명미지정 > 동다리과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Incertae Sedis > Potamididae"
+  },
+  {
+    "clssc_sstem_info_id": "1640",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 중복족목 > 루소고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Mesogastropoda > Rissoinidae"
   },
   {
     "clssc_sstem_info_id": "1641",
@@ -10631,6 +11471,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 국명미지정 > 나사고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Incertae Sedis > Turritellidae"
+  },
+  {
+    "clssc_sstem_info_id": "1645",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 나사고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Turritellidae"
   },
   {
     "clssc_sstem_info_id": "1646",
@@ -10689,6 +11536,13 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Architaenioglossa > Ampullariidae"
   },
   {
+    "clssc_sstem_info_id": "1654",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 뿔소라과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Muricidae"
+  },
+  {
     "clssc_sstem_info_id": "1655",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
@@ -10729,6 +11583,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 신복족목 > 구멍언청이고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Neogastropoda > Drilliidae"
+  },
+  {
+    "clssc_sstem_info_id": "1661",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 신복족목 > 홍줄고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Neogastropoda > Volutidae"
   },
   {
     "clssc_sstem_info_id": "1662",
@@ -10836,6 +11697,20 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Camaenidae"
   },
   {
+    "clssc_sstem_info_id": "1677",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 입술대고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Clausiliidae"
+  },
+  {
+    "clssc_sstem_info_id": "1678",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 납작평달팽이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Discidae"
+  },
+  {
     "clssc_sstem_info_id": "1679",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
@@ -10864,11 +11739,46 @@
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Stylommatophora > Philomycidae"
   },
   {
+    "clssc_sstem_info_id": "1683",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 평지달팽이아재비과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Pleurodiscidae"
+  },
+  {
+    "clssc_sstem_info_id": "1684",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 평탑달팽이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Punctidae"
+  },
+  {
     "clssc_sstem_info_id": "1685",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 병안목 > 번데기고둥과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Stylommatophora > Pupillidae"
+  },
+  {
+    "clssc_sstem_info_id": "1686",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 입고랑달팽이과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Strobilopsidae"
+  },
+  {
+    "clssc_sstem_info_id": "1687",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 대고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Subulinidae"
+  },
+  {
+    "clssc_sstem_info_id": "1688",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 진유폐목 > 뾰쪽쨈물우렁과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Eupulmonata > Succineidae"
   },
   {
     "clssc_sstem_info_id": "1689",
@@ -10890,6 +11800,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 병안목 > 호박달팽이과",
     "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Stylommatophora > Zonitidae"
+  },
+  {
+    "clssc_sstem_info_id": "1692",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 복족강 > 흡강목 > 가시고둥과",
+    "taxonomy_latin": "Animalia > Mollusca > Gastropoda > Sorbeoconcha > Bursidae"
   },
   {
     "clssc_sstem_info_id": "1693",
@@ -11459,6 +12376,13 @@
     "taxonomy_latin": "Animalia > Mollusca > Polyplacophora > Chitonida > Chitonidae"
   },
   {
+    "clssc_sstem_info_id": "1774",
+    "taxon_phlm_sn": "24",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 연체동물문 > 다판강 > 신군부목 > 털군부과",
+    "taxonomy_latin": "Animalia > Mollusca > Polyplacophora > Neoloricata > Cryptoplacidae"
+  },
+  {
     "clssc_sstem_info_id": "1775",
     "taxon_phlm_sn": "24",
     "taxon_kingdom_sn": "1",
@@ -11537,6 +12461,13 @@
   },
   {
     "clssc_sstem_info_id": "1786",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 거미강 > 통거미목 > 참통거미과",
+    "taxonomy_latin": "Animalia > Arthropoda > Arachnida > Opillionida > Phalangiidae"
+  },
+  {
+    "clssc_sstem_info_id": "1787",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 거미강 > 통거미목 > 참통거미과",
@@ -11670,6 +12601,13 @@
   },
   {
     "clssc_sstem_info_id": "1806",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 거미강 > 거미목 > 접시거미과",
+    "taxonomy_latin": "Animalia > Arthropoda > Arachnida > Araneae > Linyphiidae"
+  },
+  {
+    "clssc_sstem_info_id": "1807",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 거미강 > 거미목 > 접시거미과",
@@ -11856,6 +12794,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 거미강 > 거미목 > 깡충거미과",
     "taxonomy_latin": "Animalia > Arthropoda > Arachnida > Araneae > Salticidae"
+  },
+  {
+    "clssc_sstem_info_id": "1834",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 거미강 > 거미목 > 해방거미과",
+    "taxonomy_latin": "Animalia > Arthropoda > Arachnida > Araneae > Mimetidae"
   },
   {
     "clssc_sstem_info_id": "1835",
@@ -12439,6 +13384,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Chelicerata > Mesostigmata > Macrochelidae"
   },
   {
+    "clssc_sstem_info_id": "1918",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 협각강 > 중기문목 > 파리응애과",
+    "taxonomy_latin": "Animalia > Arthropoda > Chelicerata > Mesostigmata > Macrochelidae"
+  },
+  {
     "clssc_sstem_info_id": "1919",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -12720,6 +13672,13 @@
   },
   {
     "clssc_sstem_info_id": "1959",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 협각강 > 날개응애목 > 털조개응애과",
+    "taxonomy_latin": "Animalia > Arthropoda > Chelicerata > Oribatida > Steganacaridae"
+  },
+  {
+    "clssc_sstem_info_id": "1960",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 협각강 > 날개응애목 > 털조개응애과",
@@ -13174,6 +14133,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Malacostraca > Bathynellacea > Parabathynellidae"
   },
   {
+    "clssc_sstem_info_id": "2025",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 고하목 > 나도고하과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Bathynellacea > Parabathynellidae"
+  },
+  {
     "clssc_sstem_info_id": "2026",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -13189,6 +14155,13 @@
   },
   {
     "clssc_sstem_info_id": "2028",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 패충강 > 절병목 > 참씨벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Ostracoda > Podocopida > Cyprididae"
+  },
+  {
+    "clssc_sstem_info_id": "2029",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 패충강 > 절병목 > 참씨벌레과",
@@ -13461,6 +14434,20 @@
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Amphipoda > Gammaridae"
   },
   {
+    "clssc_sstem_info_id": "2068",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 단각목 > 육질꼬리옆새우과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Amphipoda > Corophiidae"
+  },
+  {
+    "clssc_sstem_info_id": "2069",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 단각목 > 옆새우과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Amphipoda > Gammaridae"
+  },
+  {
     "clssc_sstem_info_id": "2070",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -13473,6 +14460,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 단각목 > 이리옆새우과",
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Amphipoda > Brachyscelidae"
+  },
+  {
+    "clssc_sstem_info_id": "2072",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 단각목 > 멜리타옆새우과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Amphipoda > Melitidae"
   },
   {
     "clssc_sstem_info_id": "2073",
@@ -13634,6 +14628,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 긴노요각목 > 잡이뿔노벌레과",
     "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Calanoida > Temoridae"
+  },
+  {
+    "clssc_sstem_info_id": "2096",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 긴노요각목 > 줄자노벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Calanoida > Metridiidae"
   },
   {
     "clssc_sstem_info_id": "2097",
@@ -13888,6 +14889,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Pseudotachidiidae"
   },
   {
+    "clssc_sstem_info_id": "2133",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 갈고리노벌레목 > 딱정장수노벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Canthocamptidae"
+  },
+  {
     "clssc_sstem_info_id": "2134",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -13937,11 +14945,32 @@
     "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Hamondiidae"
   },
   {
+    "clssc_sstem_info_id": "2141",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 갈고리노벌레목 > 장수노벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Harpacticidae"
+  },
+  {
     "clssc_sstem_info_id": "2142",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 갈고리노벌레목 > 국명미지정",
     "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Nannopodidae"
+  },
+  {
+    "clssc_sstem_info_id": "2143",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 갈고리노벌레목 > 가혹노벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Laophontidae"
+  },
+  {
+    "clssc_sstem_info_id": "2144",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 갈고리노벌레목 > 가혹노벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Longipediidae"
   },
   {
     "clssc_sstem_info_id": "2145",
@@ -13972,6 +15001,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Phyllognathopodidae"
   },
   {
+    "clssc_sstem_info_id": "2149",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 갈고리노벌레목 > 날래장수노벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Harpacticoida > Tachidiidae"
+  },
+  {
     "clssc_sstem_info_id": "2150",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -13984,6 +15020,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 천장입요각목 > 도둑노벌레과",
     "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Poecilostomatoida > Bomolochidae"
+  },
+  {
+    "clssc_sstem_info_id": "2152",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 소악강 > 천장입요각목 > 아가미붙게과",
+    "taxonomy_latin": "Animalia > Arthropoda > Maxillopoda > Poecilostomatoida > Chondracanthidae"
   },
   {
     "clssc_sstem_info_id": "2153",
@@ -14259,6 +15302,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Atyidae"
   },
   {
+    "clssc_sstem_info_id": "2192",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 가재아재비과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Axiidae"
+  },
+  {
     "clssc_sstem_info_id": "2193",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -14378,6 +15428,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Sesarmidae"
   },
   {
+    "clssc_sstem_info_id": "2210",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 바위게과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Grapsidae"
+  },
+  {
     "clssc_sstem_info_id": "2211",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -14404,6 +15461,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 연갑강 > 십각목 > 말랑게과",
     "taxonomy_latin": "Animalia > Arthropoda > Malacostraca > Decapoda > Hymenosomatidae"
+  },
+  {
+    "clssc_sstem_info_id": "2215",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 가재붙이과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Laomediidae"
   },
   {
     "clssc_sstem_info_id": "2216",
@@ -14453,6 +15517,20 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 뿔물맞이게과",
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Epialtidae"
+  },
+  {
+    "clssc_sstem_info_id": "2223",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 뿔물맞이게과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Epialtidae"
+  },
+  {
+    "clssc_sstem_info_id": "2224",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 한뿔두드럭게과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Inachoididae"
   },
   {
     "clssc_sstem_info_id": "2225",
@@ -14602,6 +15680,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Raninidae"
   },
   {
+    "clssc_sstem_info_id": "2246",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 끄덕새우과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Rhynchocinetidae"
+  },
+  {
     "clssc_sstem_info_id": "2247",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -14665,11 +15750,25 @@
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Eriphiidae"
   },
   {
+    "clssc_sstem_info_id": "2256",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 비단부채게과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Menippidae"
+  },
+  {
     "clssc_sstem_info_id": "2257",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 긴손가락새우과",
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Stylodactylidae"
+  },
+  {
+    "clssc_sstem_info_id": "2258",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 십각목 > 참게과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Decapoda > Varunidae"
   },
   {
     "clssc_sstem_info_id": "2259",
@@ -14747,6 +15846,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 등각목 > 공벌레과",
     "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Isopoda > Armadillidiidae"
+  },
+  {
+    "clssc_sstem_info_id": "2270",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 갑각강 > 등각목 > 물벌레과",
+    "taxonomy_latin": "Animalia > Arthropoda > Crustacea > Isopoda > Asellidae"
   },
   {
     "clssc_sstem_info_id": "2271",
@@ -15239,6 +16345,13 @@
     "taxonomy_latin": "Animalia > Annelida > Oligochaeta > Archioligochaeta > Naididae"
   },
   {
+    "clssc_sstem_info_id": "2341",
+    "taxon_phlm_sn": "25",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 환형동물문 > 빈모강 > 물지렁이목 > 실지렁이과",
+    "taxonomy_latin": "Animalia > Annelida > Oligochaeta > Archioligochaeta > Tubifickdae"
+  },
+  {
     "clssc_sstem_info_id": "2342",
     "taxon_phlm_sn": "25",
     "taxon_kingdom_sn": "1",
@@ -15258,6 +16371,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 환형동물문 > 빈모강 > 지렁이목 > 지렁이과",
     "taxonomy_latin": "Animalia > Annelida > Oligochaeta > Neooligochaeta > Megascolecidae"
+  },
+  {
+    "clssc_sstem_info_id": "2345",
+    "taxon_phlm_sn": "25",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 환형동물문 > 빈모강 > 물지렁이목 > 지렁이과",
+    "taxonomy_latin": "Animalia > Annelida > Oligochaeta > Archioligochaeta > Megascolecidae"
   },
   {
     "clssc_sstem_info_id": "2346",
@@ -15286,6 +16406,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 환형동물문 > 거머리강 > 턱거머리목 > 돌거머리과",
     "taxonomy_latin": "Animalia > Annelida > Hirudinea > Arhynchobdellida > Erpobdellidae"
+  },
+  {
+    "clssc_sstem_info_id": "2350",
+    "taxon_phlm_sn": "25",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 환형동물문 > 국명미지정 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Animalia > Annelida > Branchiobdellae > Branchiobdellida > Branchiobdellidae"
   },
   {
     "clssc_sstem_info_id": "2351",
@@ -15806,6 +16933,13 @@
     "taxonomy_latin": "Animalia > Chordata > Thaliacea > Astigmata > Salpidae"
   },
   {
+    "clssc_sstem_info_id": "2425",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 탈리아강 > 국명미지정 > 살파과",
+    "taxonomy_latin": "Animalia > Chordata > Thaliacea > Salpida > Salpidae"
+  },
+  {
     "clssc_sstem_info_id": "2426",
     "taxon_phlm_sn": "28",
     "taxon_kingdom_sn": "1",
@@ -16077,6 +17211,13 @@
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 선태식물문 > 선강 > 국명미지정 > 대호꼬리이끼과",
     "taxonomy_latin": "Plantae > Bryophyta > Bryopsida > Incertae Sedis > Thamnobryaceae"
+  },
+  {
+    "clssc_sstem_info_id": "2465",
+    "taxon_phlm_sn": "41",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 태류식물문 > 망울이끼강 > 망울이끼목 > 국명미지정",
+    "taxonomy_latin": "Plantae > Marchantiophyta > Jungermanniopsida > Jungermanniales > Not Assigned Family"
   },
   {
     "clssc_sstem_info_id": "2466",
@@ -16779,6 +17920,13 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Anguilliformes > Muraenidae"
   },
   {
+    "clssc_sstem_info_id": "2566",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 뱀장어목 > 곰치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Anguilliformes > Muraenidae"
+  },
+  {
     "clssc_sstem_info_id": "2567",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
@@ -16812,6 +17960,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 뱀장어목 > 오리주둥이장어과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Anguilliformes > Nettastomatidae"
+  },
+  {
+    "clssc_sstem_info_id": "2572",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 뱀장어목 > 오리주둥이장어과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Anguilliformes > Nettastomatidae"
   },
   {
     "clssc_sstem_info_id": "2573",
@@ -16857,6 +18012,13 @@
   },
   {
     "clssc_sstem_info_id": "2579",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 잉어목 > 잉어과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Cypriniformes > Cyprinidae"
+  },
+  {
+    "clssc_sstem_info_id": "2580",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 잉어목 > 잉어과",
@@ -17064,6 +18226,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 대구목 > 대구과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Gadiformes > Gadidae"
+  },
+  {
+    "clssc_sstem_info_id": "2610",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 대구목 > 대구과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Gadiformes > Gadidae"
   },
   {
     "clssc_sstem_info_id": "2611",
@@ -17388,6 +18557,13 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Serranidae"
   },
   {
+    "clssc_sstem_info_id": "2657",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 바리과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Serranidae"
+  },
+  {
     "clssc_sstem_info_id": "2658",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
@@ -17430,11 +18606,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Priacanthidae"
   },
   {
+    "clssc_sstem_info_id": "2664",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 뿔돔과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Priacanthidae"
+  },
+  {
     "clssc_sstem_info_id": "2665",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 동갈돔과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Apogonidae"
+  },
+  {
+    "clssc_sstem_info_id": "2666",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 동갈돔과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Apogonidae"
   },
   {
     "clssc_sstem_info_id": "2667",
@@ -17479,11 +18669,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Echeneidae"
   },
   {
+    "clssc_sstem_info_id": "2673",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 빨판상어과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Echeneidae"
+  },
+  {
     "clssc_sstem_info_id": "2674",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 전갱이과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Carangidae"
+  },
+  {
+    "clssc_sstem_info_id": "2675",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 전갱이과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Carangidae"
   },
   {
     "clssc_sstem_info_id": "2676",
@@ -17500,11 +18704,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Leiognathidae"
   },
   {
+    "clssc_sstem_info_id": "2678",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 주둥치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Leiognathidae"
+  },
+  {
     "clssc_sstem_info_id": "2679",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 새다래과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Bramidae"
+  },
+  {
+    "clssc_sstem_info_id": "2680",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 새다래과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Bramidae"
   },
   {
     "clssc_sstem_info_id": "2681",
@@ -17519,6 +18737,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 퉁돔과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Lutjanidae"
+  },
+  {
+    "clssc_sstem_info_id": "2683",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 퉁돔과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Lutjanidae"
   },
   {
     "clssc_sstem_info_id": "2684",
@@ -17589,6 +18814,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 촉수과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Mullidae"
+  },
+  {
+    "clssc_sstem_info_id": "2694",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 촉수과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Mullidae"
   },
   {
     "clssc_sstem_info_id": "2695",
@@ -17675,6 +18907,13 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Cepolidae"
   },
   {
+    "clssc_sstem_info_id": "2707",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 홍갈치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Cepolidae"
+  },
+  {
     "clssc_sstem_info_id": "2708",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
@@ -17696,11 +18935,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Pomacentridae"
   },
   {
+    "clssc_sstem_info_id": "2711",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 자리돔과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Pomacentridae"
+  },
+  {
     "clssc_sstem_info_id": "2712",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 놀래기과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Labridae"
+  },
+  {
+    "clssc_sstem_info_id": "2713",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 놀래기과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Labridae"
   },
   {
     "clssc_sstem_info_id": "2714",
@@ -17724,11 +18977,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Zoarcidae"
   },
   {
+    "clssc_sstem_info_id": "2717",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 등가시치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Zoarcidae"
+  },
+  {
     "clssc_sstem_info_id": "2718",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 장갱이과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Stichaeidae"
+  },
+  {
+    "clssc_sstem_info_id": "2719",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 장갱이과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Stichaeidae"
   },
   {
     "clssc_sstem_info_id": "2720",
@@ -17759,11 +19026,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Pinguipedidae"
   },
   {
+    "clssc_sstem_info_id": "2724",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 양동미리과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Pinguipedidae"
+  },
+  {
     "clssc_sstem_info_id": "2725",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 꼬리점눈퉁이과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Percophidae"
+  },
+  {
+    "clssc_sstem_info_id": "2726",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 꼬리점눈퉁이과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Percophidae"
   },
   {
     "clssc_sstem_info_id": "2727",
@@ -17792,6 +19073,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 청베도라치과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Blenniidae"
+  },
+  {
+    "clssc_sstem_info_id": "2731",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 청베도라치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Blenniidae"
   },
   {
     "clssc_sstem_info_id": "2732",
@@ -17878,6 +19166,13 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Acanthuridae"
   },
   {
+    "clssc_sstem_info_id": "2745",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 양쥐돔과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Acanthuridae"
+  },
+  {
     "clssc_sstem_info_id": "2746",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
@@ -17892,11 +19187,25 @@
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Gempylidae"
   },
   {
+    "clssc_sstem_info_id": "2748",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 갈치꼬치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Gempylidae"
+  },
+  {
     "clssc_sstem_info_id": "2749",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 갈치과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Trichiuridae"
+  },
+  {
+    "clssc_sstem_info_id": "2750",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 갈치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Trichiuridae"
   },
   {
     "clssc_sstem_info_id": "2751",
@@ -17925,6 +19234,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 척삭동물문 > 조기강 > 농어목 > 노메치과",
     "taxonomy_latin": "Animalia > Chordata > Actinopterygii > Perciformes > Nomeidae"
+  },
+  {
+    "clssc_sstem_info_id": "2755",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 표유강 > 농어목 > 노메치과",
+    "taxonomy_latin": "Animalia > Chordata > Actinopterygyii > Perciformes > Nomeidae"
   },
   {
     "clssc_sstem_info_id": "2756",
@@ -18585,6 +19901,20 @@
     "taxonomy_latin": "Animalia > Chordata > Aves > Passeriformes > Emberizidae"
   },
   {
+    "clssc_sstem_info_id": "2850",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 조강 > 참새목 > 솔딱새과",
+    "taxonomy_latin": "Animalia > Chordata > Aves > Passeriformes > Muscicapidae"
+  },
+  {
+    "clssc_sstem_info_id": "2851",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 조강 > 참새목 > 멧세과",
+    "taxonomy_latin": "Animalia > Chordata > Aves > Passeriformes > Emberizidae"
+  },
+  {
     "clssc_sstem_info_id": "2852",
     "taxon_phlm_sn": "27",
     "taxon_kingdom_sn": "1",
@@ -18893,6 +20223,13 @@
     "taxonomy_latin": "Protista > Incertae sedis > Choanoflagellata > Choanoflagellida > Salpingoecidae"
   },
   {
+    "clssc_sstem_info_id": "2896",
+    "taxon_phlm_sn": "43",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 유글레나문 > 유글레나조강 > 유글레나목 > 국명미지정",
+    "taxonomy_latin": "Protista > Euglenozoa > Euglenophyceae > Euglenales > Not Assigned Family"
+  },
+  {
     "clssc_sstem_info_id": "2897",
     "taxon_phlm_sn": "61",
     "taxon_kingdom_sn": "5",
@@ -18949,6 +20286,13 @@
     "taxonomy_latin": "Protista > Parabasalia > Trichomonadea > Trichomonadida > Monocercomonadidae"
   },
   {
+    "clssc_sstem_info_id": "2905",
+    "taxon_phlm_sn": "44",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 부기체충문 > 털편모충강 > 털편모충목 > 단편모충과",
+    "taxonomy_latin": "Protista > Parabasalia > Trichomonada > Trichomonsdida > Monocercomonadidae"
+  },
+  {
     "clssc_sstem_info_id": "2906",
     "taxon_phlm_sn": "44",
     "taxon_kingdom_sn": "5",
@@ -18982,6 +20326,20 @@
     "taxon_kingdom_sn": "5",
     "taxonomy_name": "원생생물계 > 미분류 > 국명미지정 > 은편모목 > 국명미지정",
     "taxonomy_latin": "Protista > Incertae sedis > Not Assigned Class > Cryptomonadida > Goniomonadidae"
+  },
+  {
+    "clssc_sstem_info_id": "2911",
+    "taxon_phlm_sn": "61",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 미분류 > 국명미지정 > 잔편모충목 > 국명미지정",
+    "taxonomy_latin": "Protista > Incertae sedis > Not Assigned Class > Bicosoecida > Not Assigned Family"
+  },
+  {
+    "clssc_sstem_info_id": "2912",
+    "taxon_phlm_sn": "61",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 미분류 > 규질편모강 > 페디넬라목 > 국명미지정",
+    "taxonomy_latin": "Protista > Incertae sedis > Silicoflagellata > Pedinellales > Not Assigned Family"
   },
   {
     "clssc_sstem_info_id": "2913",
@@ -19045,6 +20403,20 @@
     "taxon_kingdom_sn": "5",
     "taxonomy_name": "원생생물계 > 미분류 > 이형엽상근족충강 > 다핵아메바목 > 다핵아메바과",
     "taxonomy_latin": "Protista > Incertae sedis > Heterolobosea > Pelobiontida > Pelomyxidae"
+  },
+  {
+    "clssc_sstem_info_id": "2922",
+    "taxon_phlm_sn": "61",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 미분류 > 이형엽상근족충강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Protista > Incertae sedis > Heterolobosea > Not Assigned Order > Not Assigned Family"
+  },
+  {
+    "clssc_sstem_info_id": "2923",
+    "taxon_phlm_sn": "61",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 미분류 > 국명미지정 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Protista > Incertae sedis > Not Assigned Class > Not Assigned Order > Not Assigned Family"
   },
   {
     "clssc_sstem_info_id": "2924",
@@ -19250,11 +20622,25 @@
     "taxonomy_latin": "Protista > Granulorecticulosa > Globothalamea > Lituolida > Haplophragmoididae"
   },
   {
+    "clssc_sstem_info_id": "2953",
+    "taxon_phlm_sn": "45",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 과립망상근족충문 > 유공충강 > 애직공유공충목 > 한율유공충과",
+    "taxonomy_latin": "Protista > Granulorecticulosa > Foraminifera > Textulariida > Haplophragmoididae"
+  },
+  {
     "clssc_sstem_info_id": "2954",
     "taxon_phlm_sn": "45",
     "taxon_kingdom_sn": "5",
     "taxonomy_name": "원생생물계 > 과립망상근족충문 > 글로보탈라메아강 > 더그매유공충목 > 애직공유공충과",
     "taxonomy_latin": "Protista > Granulorecticulosa > Globothalamea > Loftusiida > Textulariidae"
+  },
+  {
+    "clssc_sstem_info_id": "2955",
+    "taxon_phlm_sn": "45",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 과립망상근족충문 > 유공충강 > 애직공유공충목 > 국명미지정",
+    "taxonomy_latin": "Protista > Granulorecticulosa > Foraminifera > Textulariida > Rzehakinidae"
   },
   {
     "clssc_sstem_info_id": "2956",
@@ -19395,6 +20781,20 @@
     "taxon_kingdom_sn": "5",
     "taxonomy_name": "원생생물계 > 과립망상근족충문 > 글로보탈라메아강 > 수레바퀴유공충목 > 둥지유공충과",
     "taxonomy_latin": "Protista > Granulorecticulosa > Globothalamea > Rotaliida > Eponididae"
+  },
+  {
+    "clssc_sstem_info_id": "2976",
+    "taxon_phlm_sn": "45",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 과립망상근족충문 > 유공충강 > 국명미지정 > 둥지유공충과",
+    "taxonomy_latin": "Protista > Granulorecticulosa > Foraminifera > Rotaliida > Eponididae"
+  },
+  {
+    "clssc_sstem_info_id": "2977",
+    "taxon_phlm_sn": "45",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 과립망상근족충문 > 유공충강 > 국명미지정 > 희망유공충과",
+    "taxonomy_latin": "Protista > Granulorecticulosa > Foraminifera > Rotaliida > Eponididae"
   },
   {
     "clssc_sstem_info_id": "2978",
@@ -19563,6 +20963,13 @@
     "taxon_kingdom_sn": "5",
     "taxonomy_name": "원생생물계 > 과립망상근족충문 > 글로보탈라메아강 > 수레바퀴유공충목 > 국명미지정",
     "taxonomy_latin": "Protista > Granulorecticulosa > Globothalamea > Rotaliida > Placentulinidae"
+  },
+  {
+    "clssc_sstem_info_id": "3002",
+    "taxon_phlm_sn": "45",
+    "taxon_kingdom_sn": "5",
+    "taxonomy_name": "원생생물계 > 과립망상근족충문 > 유공충강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Protista > Granulorecticulosa > Foraminifera > Rotaliida > Placentulinidae"
   },
   {
     "clssc_sstem_info_id": "3003",
@@ -20034,6 +21441,13 @@
     "taxonomy_latin": "Protozoa > Ciliophora > Spirotrichea > Sporadotrichida > Oxytrichidae"
   },
   {
+    "clssc_sstem_info_id": "3070",
+    "taxon_phlm_sn": "50",
+    "taxon_kingdom_sn": "694",
+    "taxonomy_name": "원생동물계 > 섬모충문 > 선모 강 > 산포하모충 목 > 첨모하모충과",
+    "taxonomy_latin": "Protozoa > Ciliophora > Spirotrichea > Sporadotrichida > Oxytrichidae"
+  },
+  {
     "clssc_sstem_info_id": "3071",
     "taxon_phlm_sn": "50",
     "taxon_kingdom_sn": "694",
@@ -20195,6 +21609,20 @@
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Teloschistales > Caliciaceae"
   },
   {
+    "clssc_sstem_info_id": "3094",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 흰가시동충하초강 > 구멍사마귀지의목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Eurotiomycetes > Verrucariales > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "3095",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 접시지의목 > 매화나무지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Lecanorales > Parmeliaceae"
+  },
+  {
     "clssc_sstem_info_id": "3096",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -20307,6 +21735,13 @@
     "taxonomy_latin": "Fungi > Ascomycota > Arthoniomycetes > Arthoniales > Roccellaceae"
   },
   {
+    "clssc_sstem_info_id": "3112",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 구멍지의강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Eurotiomycetes > Incertae Sedis > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "3113",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -20340,6 +21775,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 화산고랑지의목 > 문자지의과",
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Ostropales > Graphidaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3118",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 흰가시동충하초강 > 구멍사마귀지의목 > 구멍사마귀과",
+    "taxonomy_latin": "Fungi > Ascomycota > Eurotiomycetes > Verrucariales > Verrucariaceae"
   },
   {
     "clssc_sstem_info_id": "3119",
@@ -20391,6 +21833,20 @@
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Lecanorales > Stereocaulaceae"
   },
   {
+    "clssc_sstem_info_id": "3126",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 접시지의목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Lecanorales > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "3127",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 손톱지의목 > 김지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Peltigerales > Collemataceae"
+  },
+  {
     "clssc_sstem_info_id": "3128",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -20403,6 +21859,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 손톱지의목 > 투구지의과",
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Peltigerales > Lobariaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3130",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 닭살지의목 > 숯별지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Pertusariales > Megasporaceae"
   },
   {
     "clssc_sstem_info_id": "3131",
@@ -20447,6 +21910,20 @@
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Lecanorales > Mycoblastaceae"
   },
   {
+    "clssc_sstem_info_id": "3137",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 국명미지정 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Incertae Sedis > Incertae Sedis"
+  },
+  {
+    "clssc_sstem_info_id": "3138",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 국명미지정 > 국명미지정 > 참깨지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Pleosporales > Arthopyreniaceae"
+  },
+  {
     "clssc_sstem_info_id": "3139",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
@@ -20466,6 +21943,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 닭살지의목 > 살색사마귀지의과",
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Pertusariales > Ochrolechiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3142",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 석이지의목 > 돌석류지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Umbilicariales > Ophioparmaceae"
   },
   {
     "clssc_sstem_info_id": "3143",
@@ -20496,7 +21980,21 @@
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Pertusariales > Pertusariaceae"
   },
   {
+    "clssc_sstem_info_id": "3147",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 구멍사마귀지의목 > 구멍사마귀지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Verrucariales > Verrucariaceae"
+  },
+  {
     "clssc_sstem_info_id": "3148",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Agyriales > Trapeliaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3149",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 국명미지정 > 국명미지정",
@@ -20515,6 +22013,13 @@
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 화산고랑지의목 > 해면지의과",
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Ostropales > Porinaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3152",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 구멍지의강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Eurotiomycetes > Chaetothyriales > Herpotrichiellaceae"
   },
   {
     "clssc_sstem_info_id": "3153",
@@ -20573,11 +22078,32 @@
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Incertae Sedis > Thelocarpaceae"
   },
   {
+    "clssc_sstem_info_id": "3161",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 화산고랑지의목 > 국명미지정",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Ostropales > Incertae Sedis"
+  },
+  {
     "clssc_sstem_info_id": "3162",
     "taxon_phlm_sn": "34",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 화산고랑지의목 > 부황기지의과",
     "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Ostropales > Thelotremataceae"
+  },
+  {
+    "clssc_sstem_info_id": "3163",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 좌낭균강 > 유두지의목 > 유두지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Dothideomycetes > Trypetheliales > Trypetheliaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3164",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 접시지의강 > 석이지의목 > 석이지의과",
+    "taxonomy_latin": "Fungi > Ascomycota > Lecanoromycetes > Umbilicariales > Umbilicariaceae"
   },
   {
     "clssc_sstem_info_id": "3165",
@@ -20627,6 +22153,13 @@
     "taxon_kingdom_sn": "693",
     "taxonomy_name": "유색조식물계 > 와편모조식물문 > 와편모조강 > 국명미지정 > 국명미지정",
     "taxonomy_latin": "Chromista > Dinophyta > Dinophyceae > Gonyaulacales > Ceratiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3172",
+    "taxon_phlm_sn": "53",
+    "taxon_kingdom_sn": "693",
+    "taxonomy_name": "유색조식물계 > 와편모조식물문 > 와편모조강 > 국명미지정 > 국명미지정",
+    "taxonomy_latin": "Chromista > Dinophyta > Dinophyceae > Peridiniales > Incertae Sedis"
   },
   {
     "clssc_sstem_info_id": "3173",
@@ -20951,6 +22484,13 @@
     "taxonomy_latin": "Protozoa > Euglenophyta > Euglenophyceae > Eutreptiales > Eutreptiaceae"
   },
   {
+    "clssc_sstem_info_id": "3219",
+    "taxon_phlm_sn": "56",
+    "taxon_kingdom_sn": "694",
+    "taxonomy_name": "원생동물계 > 유글레나식물문 > 유글레나조강 > 유글레나목 > 국명미지정",
+    "taxonomy_latin": "Protozoa > Euglenophyta > Euglenophyceae > Euglenales > Astasiaceae"
+  },
+  {
     "clssc_sstem_info_id": "3220",
     "taxon_phlm_sn": "56",
     "taxon_kingdom_sn": "694",
@@ -21056,6 +22596,13 @@
     "taxonomy_latin": "Plantae > Chlorophyta > Ulvophyceae > Bryopsidales > Udoteaceae"
   },
   {
+    "clssc_sstem_info_id": "3235",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 갈파래강 > 연두실방패말목 > 연두실방패말과",
+    "taxonomy_latin": "Plantae > Chlorophyta > Ulvophyceae > Chaetopeldiales > Chaetopeltidaceae"
+  },
+  {
     "clssc_sstem_info_id": "3236",
     "taxon_phlm_sn": "39",
     "taxon_kingdom_sn": "2",
@@ -21112,6 +22659,13 @@
     "taxonomy_latin": "Plantae > Chlorophyta > Ulvophyceae > Ulotrichales > Gayraliaceae"
   },
   {
+    "clssc_sstem_info_id": "3244",
+    "taxon_phlm_sn": "39",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 녹조식물문 > 갈파래강 > 초록실목 > 초록실과",
+    "taxonomy_latin": "Plantae > Chlorophyta > Ulvophyceae > Ulotrichales > Ulotrichaceae"
+  },
+  {
     "clssc_sstem_info_id": "3245",
     "taxon_phlm_sn": "39",
     "taxon_kingdom_sn": "2",
@@ -21162,6 +22716,13 @@
   },
   {
     "clssc_sstem_info_id": "3252",
+    "taxon_phlm_sn": "54",
+    "taxon_kingdom_sn": "693",
+    "taxonomy_name": "유색조식물계 > 대롱편모조식물문 > 갈조강 > 솜털목 > 솜말과",
+    "taxonomy_latin": "Chromista > Ochrophyta > Phaeophyceae > Ectocarpales > Acinetosporaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3253",
     "taxon_phlm_sn": "54",
     "taxon_kingdom_sn": "693",
     "taxonomy_name": "유색조식물계 > 대롱편모조식물문 > 갈조강 > 솜털목 > 솜말과",
@@ -21672,11 +23233,200 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Hemiptera > Ricaniidae"
   },
   {
+    "clssc_sstem_info_id": "3429",
+    "taxon_phlm_sn": "298",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 화성암문(원석) > 심성암 > 심성암 > 심성암",
+    "taxonomy_latin": "Rock > Igneous rock > Plutonic rock > Plutonic rock > Plutonic rock"
+  },
+  {
+    "clssc_sstem_info_id": "3430",
+    "taxon_phlm_sn": "298",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 화성암문(원석) > 화산암 > 화산암 > 화산암",
+    "taxonomy_latin": "Rock > Igneous rock > Volcanic rock > Volcanic rock > Volcanic rock"
+  },
+  {
+    "clssc_sstem_info_id": "3431",
+    "taxon_phlm_sn": "299",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 퇴적암문(원석) > 역암 > 역암 > 역암",
+    "taxonomy_latin": "Rock > Sedimentary rock > Conglomerate > Conglomerate > Conglomerate"
+  },
+  {
+    "clssc_sstem_info_id": "3432",
+    "taxon_phlm_sn": "299",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 퇴적암문(원석) > 이암 > 이암 > 이암",
+    "taxonomy_latin": "Rock > Sedimentary rock > Mudstone > Mudstone > Mudstone"
+  },
+  {
+    "clssc_sstem_info_id": "3433",
+    "taxon_phlm_sn": "299",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 퇴적암문(원석) > 사암 > 사암 > 사암",
+    "taxonomy_latin": "Rock > Sedimentary rock > Sandstone > Sandstone > Sandstone"
+  },
+  {
+    "clssc_sstem_info_id": "3434",
+    "taxon_phlm_sn": "299",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 퇴적암문(원석) > 셰일 > 셰일 > 셰일",
+    "taxonomy_latin": "Rock > Sedimentary rock > Shale > Shale > Shale"
+  },
+  {
+    "clssc_sstem_info_id": "3435",
+    "taxon_phlm_sn": "300",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 변성암문(원석) > 혼펠스 > 혼펠스 > 혼펠스",
+    "taxonomy_latin": "Rock > Metamorphic rock > Hornfels > Hornfels > Hornfels"
+  },
+  {
+    "clssc_sstem_info_id": "3436",
+    "taxon_phlm_sn": "300",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 변성암문(원석) > 규암 > 규암 > 규암",
+    "taxonomy_latin": "Rock > Metamorphic rock > Quartzite > Quartzite > Quartzite"
+  },
+  {
+    "clssc_sstem_info_id": "3437",
+    "taxon_phlm_sn": "300",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 변성암문(원석) > 대리암 > 대리암 > 대리암",
+    "taxonomy_latin": "Rock > Metamorphic rock > Marble > Marble > Marble"
+  },
+  {
+    "clssc_sstem_info_id": "3438",
+    "taxon_phlm_sn": "300",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 변성암문(원석) > 편마암 > 편마암 > 편마암",
+    "taxonomy_latin": "Rock > Metamorphic rock > Gneiss > Gneiss > Gneiss"
+  },
+  {
+    "clssc_sstem_info_id": "3439",
+    "taxon_phlm_sn": "300",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "암석 > 변성암문(원석) > 각섬암 > 각섬암 > 각섬암",
+    "taxonomy_latin": "Rock > Metamorphic rock > Amphibolite > Amphibolite > Amphibolite"
+  },
+  {
+    "clssc_sstem_info_id": "3440",
+    "taxon_phlm_sn": "301",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "광물 > 원소광물문(원석) > 원소광물 > 원소광물 > 원소광물",
+    "taxonomy_latin": "Mineral > Native elements > Native elements > Native elements > Native elements"
+  },
+  {
+    "clssc_sstem_info_id": "3441",
+    "taxon_phlm_sn": "302",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "광물 > 화합물광물문(원석) > 화합물광물 > 화합물광물 > 화합물광물",
+    "taxonomy_latin": "Mineral > Chemical compound > Chemical compound > Chemical compound > Chemical compound"
+  },
+  {
+    "clssc_sstem_info_id": "3442",
+    "taxon_phlm_sn": "303",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "보석 > 천연보석문(원석) > 무기질보석 > 무기질보석 > 무기질보석",
+    "taxonomy_latin": "Gem > Natural gemstone > Inorganic gemstone > Inorganic gemstone > Inorganic gemstone"
+  },
+  {
+    "clssc_sstem_info_id": "3443",
+    "taxon_phlm_sn": "303",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "보석 > 천연보석문(원석) > 유기질보석 > 유기질보석 > 유기질보석",
+    "taxonomy_latin": "Gem > Natural gemstone > Organic gemstone > Organic gemstone > Organic gemstone"
+  },
+  {
+    "clssc_sstem_info_id": "3444",
+    "taxon_phlm_sn": "304",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "보석 > 인공석문(원석) > 합성석 > 합성석 > 합성석",
+    "taxonomy_latin": "Gem > Man made gemstone > Synthetic gemstone > Synthetic gemstone > Synthetic gemstone"
+  },
+  {
+    "clssc_sstem_info_id": "3445",
+    "taxon_phlm_sn": "304",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "보석 > 인공석문(원석) > 인조석 > 인조석 > 인조석",
+    "taxonomy_latin": "Gem > Man made gemstone > Artificial gemstone > Artificial gemstone > Artificial gemstone"
+  },
+  {
+    "clssc_sstem_info_id": "3446",
+    "taxon_phlm_sn": "304",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "보석 > 인공석문(원석) > 모조석 > 모조석 > 모조석",
+    "taxonomy_latin": "Gem > Man made gemstone > Imitation gemstone > Imitation gemstone > Imitation gemstone"
+  },
+  {
+    "clssc_sstem_info_id": "3447",
+    "taxon_phlm_sn": "305",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "보석 > 처리석문(원석) > 처리석 > 처리석 > 처리석",
+    "taxonomy_latin": "Gem > Altered stone > Altered stone > Altered stone > Altered stone"
+  },
+  {
+    "clssc_sstem_info_id": "3448",
+    "taxon_phlm_sn": "306",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "화석 > 척추동물문 > 척추동물류 > 척추동물류 > 척추동물류",
+    "taxonomy_latin": "Fossil > Vertebrates > Vertebrates > Vertebrates > Vertebrates"
+  },
+  {
+    "clssc_sstem_info_id": "3449",
+    "taxon_phlm_sn": "307",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "화석 > 무척추동물문 > 무척추동물류 > 무척추동물류 > 무척추동물류",
+    "taxonomy_latin": "Fossil > Invertebrates > Invertebrates > Invertebrates > Invertebrates"
+  },
+  {
+    "clssc_sstem_info_id": "3450",
+    "taxon_phlm_sn": "308",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "화석 > 식물문 > 식물류 > 식물류 > 식물류",
+    "taxonomy_latin": "Fossil > Plants > Plants > Plants > Plants"
+  },
+  {
+    "clssc_sstem_info_id": "3451",
+    "taxon_phlm_sn": "309",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "운석 > 석질운석문(원석) > 석질운석 > 석질운석 > 석질운석",
+    "taxonomy_latin": "Meteorites > Stony metorite > Stony metorite > Stony metorite > Stony metorite"
+  },
+  {
+    "clssc_sstem_info_id": "3452",
+    "taxon_phlm_sn": "310",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "운석 > 철질운석문(원석) > 철질운석 > 철질운석 > 철질운석",
+    "taxonomy_latin": "Meteorites > Iron meteorite > Iron meteorite > Iron meteorite > Iron meteorite"
+  },
+  {
+    "clssc_sstem_info_id": "3453",
+    "taxon_phlm_sn": "311",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "운석 > 석철질운석문(원석) > 석철질운석 > 석철질운석 > 석철질운석",
+    "taxonomy_latin": "Meteorites > Stony iron meteorite > Stony iron meteorite > Stony iron meteorite > Stony iron meteorite"
+  },
+  {
+    "clssc_sstem_info_id": "3454",
+    "taxon_phlm_sn": "312",
+    "taxon_kingdom_sn": "",
+    "taxonomy_name": "운석 > 텍타이트문(원석) > 텍타이트 > 텍타이트 > 텍타이트",
+    "taxonomy_latin": "Meteorites > Tektite > Tektite > Tektite > Tektite"
+  },
+  {
     "clssc_sstem_info_id": "3455",
     "taxon_phlm_sn": "32",
     "taxon_kingdom_sn": "3",
     "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 먹물버섯과",
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Coprinaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3456",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 광대파리과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Trypetidae"
   },
   {
     "clssc_sstem_info_id": "3457",
@@ -21733,6 +23483,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 약대벌레목 > 약대벌레과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Raphidioptera > Inocelliidae"
+  },
+  {
+    "clssc_sstem_info_id": "3466",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 태극나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Erebidae"
   },
   {
     "clssc_sstem_info_id": "3467",
@@ -21805,6 +23562,27 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Milichiidae"
   },
   {
+    "clssc_sstem_info_id": "3477",
+    "taxon_phlm_sn": "700",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 속씨식물문 > 쌍떡잎식물강 > 꿀풀목 > 꿀풀과",
+    "taxonomy_latin": "Plantae > Angiosperm > Dicotyledoneae > Lamiales > Lamiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3478",
+    "taxon_phlm_sn": "700",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 속씨식물문 > 백합강 > 백합목 > 붓꽃과",
+    "taxonomy_latin": "Plantae > Angiosperm > Liliopsida > Liliales > Iridaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3479",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 쥐손이풀목 > 운향과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Geraniales > Rutaceae"
+  },
+  {
     "clssc_sstem_info_id": "3480",
     "taxon_phlm_sn": "31",
     "taxon_kingdom_sn": "2",
@@ -21812,11 +23590,32 @@
     "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Parietales > Tamaricaceae"
   },
   {
+    "clssc_sstem_info_id": "3481",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 중심자목 > 석죽과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Centrospermales > Caryophyllaceae"
+  },
+  {
     "clssc_sstem_info_id": "3482",
     "taxon_phlm_sn": "31",
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 초롱꽃목 > 국화과",
     "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Campanulales > Compositae"
+  },
+  {
+    "clssc_sstem_info_id": "3483",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 통화식물목 > 현삼과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Tubiflorales > Scrophulariaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3484",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 산형목 > 산형과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Umbellales > Umbelliferae"
   },
   {
     "clssc_sstem_info_id": "3485",
@@ -21917,6 +23716,13 @@
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Depressariidae"
   },
   {
+    "clssc_sstem_info_id": "3501",
+    "taxon_phlm_sn": "29",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 양치식물문 > 고사리강 > 고사리목 > 관중과",
+    "taxonomy_latin": "Plantae > Pteridophyta > Polypodiopsida > Polypodiales > Dryopteridaceae"
+  },
+  {
     "clssc_sstem_info_id": "3502",
     "taxon_phlm_sn": "6",
     "taxon_kingdom_sn": "1",
@@ -22006,6 +23812,13 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 노린재목 > 짚신깍지벌레과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Hemiptera > Monophlebidae"
+  },
+  {
+    "clssc_sstem_info_id": "3515",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 등갑파리과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Celyphidae"
   },
   {
     "clssc_sstem_info_id": "3516",
@@ -22111,6 +23924,13 @@
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 질경이목 > 질경이과",
     "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Plantaginales > Plantaginaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3532",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 포유동물강 > 설치목 > 다람쥐과",
+    "taxonomy_latin": "Animalia > Chordata > Mammalia > Rodentia > Sciuridae"
   },
   {
     "clssc_sstem_info_id": "3533",
@@ -22974,6 +24794,13 @@
     "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Hymenogastraceae"
   },
   {
+    "clssc_sstem_info_id": "3657",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 나비목 > 밤나방과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Lepidoptera > Noctuidae"
+  },
+  {
     "clssc_sstem_info_id": "3658",
     "taxon_phlm_sn": "54",
     "taxon_kingdom_sn": "693",
@@ -23098,5 +24925,75 @@
     "taxon_kingdom_sn": "1",
     "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 죽마파리과",
     "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Micropezidae"
+  },
+  {
+    "clssc_sstem_info_id": "3698",
+    "taxon_phlm_sn": "27",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 척삭동물문 > 거미강 > 통거미목 > 굳은몸통거미과",
+    "taxonomy_latin": "Animalia > Chordata > Arachnida > Opillionida > Sclerosomatidae"
+  },
+  {
+    "clssc_sstem_info_id": "3699",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 파리목 > 녹파리과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Diptera > Psilidae"
+  },
+  {
+    "clssc_sstem_info_id": "3700",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 풀잠자리목 > 가루풀잠자리과",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Neuroptera > Coniopterygidae"
+  },
+  {
+    "clssc_sstem_info_id": "3701",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 주름버섯목 > 막배버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Agaricales > Hymenogastraceae"
+  },
+  {
+    "clssc_sstem_info_id": "3702",
+    "taxon_phlm_sn": "32",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 담자균문 > 주름버섯강 > 그물버섯목 > 은행잎버섯과",
+    "taxonomy_latin": "Fungi > Basidiomycota > Agaricomycetes > Boletales > Tapinellaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3703",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 헬로티아과",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Helotiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3704",
+    "taxon_phlm_sn": "34",
+    "taxon_kingdom_sn": "3",
+    "taxonomy_name": "균계 > 자낭균문 > 두건버섯강 > 고무버섯목 > 단추고무버섯과",
+    "taxonomy_latin": "Fungi > Ascomycota > Leotiomycetes > Helotiales > Helotiaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3705",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 녹나무목 > 받침꽃과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Laurales > Calycanthaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3706",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 백합강 > 생강목 > 물칸나과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Liliopsida > Zingiberales > Marantaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3707",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 석죽목 > 탈리눔과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Talinaceae"
   }
 ]

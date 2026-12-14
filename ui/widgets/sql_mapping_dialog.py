@@ -178,7 +178,8 @@ class SQLMappingDialog(QDialog):
         self.sync_type_filter()
         form.addRow(self.all_rows)
         self.seq_mode = QComboBox()
-        for label, key in (("고정 순번", "fixed"), ("연결 키별 MAX + 1", "max_per_key"), ("엑셀 SEQ 컬럼 사용", "source")):
+        for label, key in (("고정 순번", "fixed"), ("동일 연결 키 내 행 순서대로 1, 2, 3", "increment_per_key"),
+                           ("연결 키별 MAX + 1", "max_per_key"), ("엑셀 SEQ 컬럼 사용", "source")):
             self.seq_mode.addItem(label, key)
         self.seq_mode.setCurrentIndex(max(0, self.seq_mode.findData(profile.get("sequence_mode"))))
         self.seq_value = QLineEdit(str(profile.get("sequence_value", "1")))
@@ -277,21 +278,27 @@ class SQLMappingDialog(QDialog):
             for col in profile["columns"]:
                 if col["name"] not in FILENAME_COLUMNS:
                     continue
-                filename, local, problems = "", "", list(errors)
+                filename, local, destination, problems = "", "", "", list(errors)
                 mode = "폴더 ↔ DB 번호" if col.get("folder_lookup") else (col.get("source") or "고정값")
                 try:
                     if col.get("folder_lookup"):
                         if index_error:
                             raise ValueError(index_error)
-                        path = index.filepath(dbno, profile["kind"], col)
-                        filename, local = path.name, str(path)
+                        if profile["kind"] == "observation_image":
+                            paths = index.image_filepaths(dbno, col)
+                            filename = ", ".join(path.name for path in paths)
+                            local = "\n".join(str(path) for path in paths)
+                            destination = "\n".join(nas + path.name for path in paths) if nas else ""
+                        else:
+                            path = index.filepath(dbno, profile["kind"], col)
+                            filename, local = path.name, str(path)
                     else:
                         filename = str(mapped_value(col, row) or "")
                     if not filename and col.get("required"):
                         problems.append("필수 파일명이 비어 있습니다.")
                 except ValueError as exc:
                     problems.append(str(exc))
-                records.append([excel_row, key, dbno, f"{col['name']} / {mode}", filename, local or "로컬 파일 매칭 안 함", nas, nas + filename if nas and filename else "", "; ".join(problems) or "매핑 확인 (DB 검증 전)"])
+                records.append([excel_row, key, dbno, f"{col['name']} / {mode}", filename, local or "로컬 파일 매칭 안 함", nas, destination or (nas + filename if nas and filename else ""), "; ".join(problems) or "매핑 확인 (DB 검증 전)"])
         table = self.mapping_preview
         table.setColumnCount(len(headers))
         table.setHorizontalHeaderLabels(headers)

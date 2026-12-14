@@ -21,7 +21,8 @@ def image_profile(label, table, key, aliases, specimen=False):
     ]
     columns.append(column("FILE_DTL_CONT", ("이미지 설명", "이미지설명")))
     return {"label": label, "table": table, "key": key, "sequence": "IMAGE_SEQ",
-            "sequence_mode": "fixed", "sequence_value": "1", "sequence_confirmed": True,
+            "sequence_mode": "fixed" if specimen else "increment_per_key",
+            "sequence_value": "1", "sequence_confirmed": True,
             "nas_template": f"/NAS/naris/{'smpl' if specimen else 'obsrv'}/naris/{{기관코드}}/", "columns": columns, "media_names": ["이미지", label, "image"]}
 
 

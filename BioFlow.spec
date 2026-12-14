@@ -56,6 +56,22 @@ if _missing_seed_files:
     raise FileNotFoundError(f"Missing release seed files: {_missing_seed_files}")
 seed_data = [(path, str(Path(path).parent)) for path in _release_seed_files]
 
+# Final/GBIF workbooks are runtime templates, not user output. A clean checkout
+# must contain all of them; otherwise PyInstaller's recursive assets collection
+# simply omits the missing files and still reports a successful build.
+_excel_templates = (
+    Path('assets/excel/gbif.xlsx'),
+    Path('assets/excel/observation_final.xlsx'),
+    Path('assets/excel/specimen_final.xlsx'),
+)
+_missing_excel_templates = [str(path) for path in _excel_templates if not path.is_file()]
+if _missing_excel_templates:
+    raise FileNotFoundError(
+        'Missing Excel templates required by the application: '
+        + ', '.join(_missing_excel_templates)
+        + '. Ensure these files are tracked in Git before building.'
+    )
+
 # Ship media tools so capture and video metadata work on PCs without ffmpeg in PATH.
 media_tool_binaries = []
 for tool_name in ('ffmpeg', 'ffprobe'):
@@ -121,6 +137,19 @@ coll = COLLECT(
     upx_exclude=[],
     name=f'BioFlow-{APP_VERSION}',
 )
+
+# Fail the release build if a PyInstaller/configuration change drops a template
+# even though it existed in the source tree.
+_packaged_assets = Path(coll.name) / '_internal' / 'assets' / 'excel'
+_missing_packaged_templates = [
+    path.name for path in _excel_templates
+    if not (_packaged_assets / path.name).is_file()
+]
+if _missing_packaged_templates:
+    raise FileNotFoundError(
+        'Excel templates were not collected into the build: '
+        + ', '.join(_missing_packaged_templates)
+    )
 
 # Keep the immutable address references beside the EXE, outside the embedded
 # archive and outside user-data seeding. Package only the small standardized

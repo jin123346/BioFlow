@@ -12,6 +12,18 @@ CLASSIFICATION_DIR = DATA_DIR / "classification"
 CLASSIFICATION_FILE = CLASSIFICATION_DIR / "master.json"
 CLASSIFICATION_VERSION_FILE = CLASSIFICATION_DIR / "version.json"
 REQUIRED_COLUMNS = ["clssc_sstem_info_id", "taxon_phlm_sn", "taxon_kingdom_sn", "taxonomy_name", "taxonomy_latin"]
+NARIS_COLUMNS = {
+    "id": "분류체계정보ID",
+    "phylum_sequence": "분류군순번",
+    "base_latin": "분류군명(라틴)",
+    "base_korean": "분류군명(국문)",
+    "class_latin": "강명라틴명",
+    "class_korean": "강명국문명",
+    "order_latin": "목명라틴명",
+    "order_korean": "목명국문명",
+    "family_latin": "과명라틴명",
+    "family_korean": "과명국문명",
+}
 RANK_FIELDS = [("계 국문", "계 영명"), ("문 국문", "문 영명"), ("강 국문", "강 영명"),
                ("목 국문", "목 영명"), ("과 국문", "과 영명")]
 
@@ -115,17 +127,107 @@ def install_reference(payload, version, expected_sha256=None):
     return manifest
 
 
-def import_reference_excel(path, version):
+def _header_key(value):
+    return "".join(str(value or "").replace("\n", "").split()).casefold()
+
+
+def _clean(value):
+    if pd.isna(value):
+        return ""
+    if isinstance(value, float) and value.is_integer():
+        return str(int(value))
+    return str(value).strip()
+
+
+def _join_taxonomy(*values):
+    return " > ".join(_clean(value) for value in values if _clean(value))
+
+
+def _kingdom_sequences():
+    """Reuse known kingdom IDs; the NARIS export does not include this field."""
+    try:
+        records = json.loads(CLASSIFICATION_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError, TypeError):
+        return {}
+    result = {}
+    ambiguous = set()
+    for record in records if isinstance(records, list) else []:
+        prefix = _clean(record.get("taxonomy_latin", "")).split(">")[0].strip().casefold()
+        sequence = _clean(record.get("taxon_kingdom_sn", ""))
+        if not prefix or not sequence:
+            continue
+        if prefix in result and result[prefix] != sequence:
+            ambiguous.add(prefix)
+        else:
+            result[prefix] = sequence
+    return {key: value for key, value in result.items() if key not in ambiguous}
+
+
+def read_reference_excel_records(path):
+    """Read either the internal schema or a two-row NARIS classification export."""
     with pd.ExcelFile(path) as workbook:
-        frame = workbook.parse(workbook.sheet_names[0])
-    if any(column not in frame for column in REQUIRED_COLUMNS):
-        raise ValueError("분류군정보 엑셀의 필수 컬럼이 없습니다.")
-    def clean(value):
-        if pd.isna(value):
-            return ""
-        if isinstance(value, float) and value.is_integer():
-            return str(int(value))
-        return str(value).strip()
-    records = [{column: clean(record[column]) for column in REQUIRED_COLUMNS} for record in frame.to_dict("records")]
+        selected = None
+        header_row = None
+        for sheet_name in workbook.sheet_names:
+            preview = workbook.parse(sheet_name, header=None, nrows=20)
+            for row_index, row in preview.iterrows():
+                keys = {_header_key(value) for value in row if not pd.isna(value)}
+                if _header_key(REQUIRED_COLUMNS[0]) in keys or _header_key(NARIS_COLUMNS["id"]) in keys:
+                    selected, header_row = sheet_name, int(row_index)
+                    break
+            if selected is not None:
+                break
+        if selected is None:
+            raise ValueError("분류체계정보ID 헤더 행을 찾을 수 없습니다.")
+        frame = workbook.parse(selected, header=header_row)
+
+    actual = {_header_key(column): column for column in frame.columns}
+    if all(_header_key(column) in actual for column in REQUIRED_COLUMNS):
+        records = [
+            {column: _clean(row[actual[_header_key(column)]]) for column in REQUIRED_COLUMNS}
+            for row in frame.to_dict("records")
+        ]
+        return records, {"sheet": selected, "header_row": header_row + 1, "source_rows": len(frame), "skipped_rows": 0}
+
+    missing = [label for label in NARIS_COLUMNS.values() if _header_key(label) not in actual]
+    if missing:
+        raise ValueError("분류군정보 엑셀의 필수 컬럼이 없습니다: " + ", ".join(missing))
+
+    source_columns = {key: actual[_header_key(label)] for key, label in NARIS_COLUMNS.items()}
+    kingdoms = _kingdom_sequences()
+    records = []
+    skipped = 0
+    for row in frame.to_dict("records"):
+        identifier = _clean(row[source_columns["id"]])
+        if not identifier.isdigit() or int(identifier) <= 0:
+            skipped += 1
+            continue
+        taxonomy_latin = _join_taxonomy(
+            row[source_columns["base_latin"]], row[source_columns["class_latin"]],
+            row[source_columns["order_latin"]], row[source_columns["family_latin"]],
+        )
+        taxonomy_name = _join_taxonomy(
+            row[source_columns["base_korean"]], row[source_columns["class_korean"]],
+            row[source_columns["order_korean"]], row[source_columns["family_korean"]],
+        )
+        # 과 기준 매칭 자료는 계·문·강·목·과의 5단계가 모두 있어야 한다.
+        if len(taxonomy_latin.split(" > ")) != 5 or len(taxonomy_name.split(" > ")) != 5:
+            skipped += 1
+            continue
+        kingdom = taxonomy_latin.split(" > ")[0].casefold()
+        records.append({
+            "clssc_sstem_info_id": identifier,
+            "taxon_phlm_sn": _clean(row[source_columns["phylum_sequence"]]),
+            "taxon_kingdom_sn": kingdoms.get(kingdom, ""),
+            "taxonomy_name": taxonomy_name,
+            "taxonomy_latin": taxonomy_latin,
+        })
+    return records, {"sheet": selected, "header_row": header_row + 1, "source_rows": len(frame), "skipped_rows": skipped}
+
+
+def import_reference_excel(path, version):
+    records, details = read_reference_excel_records(path)
     payload = (json.dumps(records, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-    return install_reference(payload, version)
+    result = install_reference(payload, version)
+    result.update(details)
+    return result

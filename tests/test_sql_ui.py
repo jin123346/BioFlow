@@ -122,7 +122,8 @@ class SQLUITests(unittest.TestCase):
                     seq = result["columns"][seq_index]
                     self.assertEqual((seq["type"], seq["length"], seq["constant"]), ("CHAR", 1, "1"))
                     self.assertTrue(all(not control.isEnabled() for control in dialog.controls[seq_index]))
-                    self.assertEqual(result["value_codes"], ["03"])
+                    expected_codes = ["01", "03"] if kind == "observation_image" else ["03"]
+                    self.assertEqual(result["value_codes"], expected_codes)
                 if kind == "observation_video":
                     thumb = next(col for col in result["columns"] if col["name"] == "LVBNG_MVPCT_RPRSN_IMAGE")
                     self.assertEqual(thumb["length"], 100)

@@ -39,6 +39,44 @@ class MediaFileIndex:
     def filename(self, database_number, kind, column):
         return self.filepath(database_number, kind, column).name
 
+    def image_filepaths(self, database_number, column):
+        """Return db_no, db_no_1, db_no_2... images in numeric suffix order."""
+        if isinstance(database_number, MissingFormulaValue):
+            raise ValueError("파일명 매칭용 DB 번호 수식을 엑셀에서 재계산해 주세요.")
+        number = normalize_text(database_number)
+        if not number:
+            raise ValueError("파일명 매칭용 데이터베이스번호 컬럼 또는 값이 없습니다.")
+        extensions = MEDIA_EXTENSIONS["image"]
+        chosen = str(column.get("filename_extension") or "").strip().lower()
+        if chosen:
+            chosen = chosen if chosen.startswith(".") else "." + chosen
+            if not re.fullmatch(r"\.[a-z0-9]{1,12}", chosen) or chosen not in extensions:
+                raise ValueError(f"{column['name']}: 선택한 미디어 유형에 맞는 확장자를 지정해 주세요.")
+            extensions = {chosen}
+
+        base = number.casefold()
+        pattern = re.compile(rf"^{re.escape(base)}(?:_(\d+))?$")
+        by_order = defaultdict(list)
+        for stem, paths in self.by_stem.items():
+            match = pattern.fullmatch(stem)
+            if not match:
+                continue
+            order = 0 if match.group(1) is None else int(match.group(1))
+            by_order[order].extend(path for path in paths if path.suffix.lower() in extensions)
+        if not by_order:
+            raise ValueError(
+                f"DB 번호 '{number}', '{number}_1', '{number}_2' 등과 일치하는 image 파일이 없습니다."
+            )
+        for order, paths in by_order.items():
+            if len(paths) != 1:
+                names = ", ".join(str(path.relative_to(self.root)) for path in sorted(paths)[:5])
+                suffix = "" if order == 0 else f"_{order}"
+                raise ValueError(
+                    f"DB 번호 '{number}{suffix}'의 파일 후보가 {len(paths)}개입니다: {names}. "
+                    "폴더나 확장자를 좁혀 주세요."
+                )
+        return [by_order[order][0] for order in sorted(by_order)]
+
     def filepath(self, database_number, kind, column):
         if isinstance(database_number, MissingFormulaValue):
             raise ValueError("파일명 매칭용 DB 번호 수식을 엑셀에서 재계산해 주세요.")
