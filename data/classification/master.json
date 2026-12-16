@@ -24995,5 +24995,40 @@
     "taxon_kingdom_sn": "2",
     "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 석죽목 > 탈리눔과",
     "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Talinaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3708",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 도금양목 > 야모란과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Myrtales > Melastomataceae"
+  },
+  {
+    "clssc_sstem_info_id": "3709",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 무황자나무목 > 운향과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Rutaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3710",
+    "taxon_phlm_sn": "31",
+    "taxon_kingdom_sn": "2",
+    "taxonomy_name": "식물계 > 피자식물문 > 목련강 > 프로테아목 > 프로테아과",
+    "taxonomy_latin": "Plantae > Magnoliophyta > Magnoliopsida > Proteales > Proteaceae"
+  },
+  {
+    "clssc_sstem_info_id": "3711",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 잠자리목 > 국명미지정",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Odonata > Euphaeidae"
+  },
+  {
+    "clssc_sstem_info_id": "3712",
+    "taxon_phlm_sn": "6",
+    "taxon_kingdom_sn": "1",
+    "taxonomy_name": "동물계 > 절지동물문 > 곤충강 > 노린재목 > 국명미지정",
+    "taxonomy_latin": "Animalia > Arthropoda > Insecta > Acanthosomatidae > Tessaratomidae"
   }
 ]

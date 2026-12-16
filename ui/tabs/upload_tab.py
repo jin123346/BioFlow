@@ -9,6 +9,7 @@ import time
 import urllib.parse
 import urllib.request
 from datetime import datetime
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
@@ -1571,7 +1572,7 @@ class UploadTab(QWidget):
             self.set_form_value(field, value, self.specimen_form_widgets)
 
         if len(matches) > 1:
-            self.set_specimen_species_status(f"중복 {len(matches)}건, 첫 항목 적용")
+            self.set_specimen_species_status(f"중복 {len(matches)}건, 입력 학명과 가장 가까운 항목 적용")
         else:
             self.set_specimen_species_status("마스터 적용 완료")
 
@@ -2925,13 +2926,31 @@ html, body, #map {{ height: 100%; margin: 0; }}
 
     def find_species_matches(self, korean, scientific, prefer_scientific=False):
         if getattr(self, "_species_database_available", False):
-            return self.master_service.find_matches(
+            matches = self.master_service.find_matches(
                 korean, self.scientific_name_key(scientific), prefer_scientific
             )
-        latin_matches = getattr(self, "species_scientific_lookup", {}).get(self.scientific_name_key(scientific), [])
-        if prefer_scientific:
-            return latin_matches
-        return self.species_name_lookup.get(korean, []) if korean else latin_matches
+        else:
+            latin_matches = getattr(self, "species_scientific_lookup", {}).get(
+                self.scientific_name_key(scientific), []
+            )
+            if prefer_scientific:
+                matches = latin_matches
+            else:
+                matches = self.species_name_lookup.get(korean, []) if korean else latin_matches
+        return self.rank_species_matches(matches, scientific)
+
+    @staticmethod
+    def rank_species_matches(matches, scientific):
+        """Put the candidate closest to the full user-entered scientific name first."""
+        scientific = normalize_text(scientific).casefold()
+        if not scientific or len(matches) < 2:
+            return matches
+
+        def score(record):
+            candidate = normalize_text(record.get("학명")).casefold()
+            return candidate == scientific, SequenceMatcher(None, scientific, candidate).ratio()
+
+        return sorted(matches, key=score, reverse=True)
 
     def rebuild_lookups(self):
         self.project_lookup = {self.project_label(project): project for project in self.projects}
@@ -3295,7 +3314,7 @@ html, body, #map {{ height: 100%; margin: 0; }}
         self.set_form_value("종고유ID", species_id)
 
         if len(matches) > 1:
-            self.set_species_status(f"중복 {len(matches)}건, 첫 항목 적용")
+            self.set_species_status(f"중복 {len(matches)}건, 입력 학명과 가장 가까운 항목 적용")
         else:
             self.set_species_status("마스터 적용 완료")
 
@@ -3425,7 +3444,11 @@ html, body, #map {{ height: 100%; margin: 0; }}
 
                 korean_name = normalize_text(cell(row, "국명"))
                 scientific_name = cell(row, "학명")
-                matches = self.find_species_matches(korean_name, scientific_name) if korean_name else []
+                matches = (
+                    self.find_species_matches(korean_name, scientific_name)
+                    if korean_name or scientific_name
+                    else []
+                )
                 if not matches and scientific_name:
                     key = self.scientific_name_key(scientific_name)
                     if key not in scientific_lookup and getattr(self, "_species_database_available", False):

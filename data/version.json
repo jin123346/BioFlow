@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-11 14:45:29",
+  "version": "2026-12-16 17:42:16",
   "species_file": "species_master.sqlite",
   "species_schema_version": 1,
-  "species_rows": 45628,
-  "species_sha256": "3c7d1dd67e94de36146e5e6c072240b2b5afeeb310021e36f561c9fa65986b75"
+  "species_rows": 45795,
+  "species_sha256": "8d96919e1b1677af0366fe13e1c689312f86db573d34f73a08c447981d792721"
 }

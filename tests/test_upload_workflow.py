@@ -50,6 +50,28 @@ class UploadWorkflowTests(unittest.TestCase):
         widgets["사업별 순번"].editingFinished.emit()
         return table, columns, widgets
 
+    def test_scientific_candidates_are_ranked_by_full_input_not_master_order(self):
+        candidates = [
+            {"종고유ID": "1", "학명": "Xylotrupes gideon"},
+            {"종고유ID": "2", "학명": "Xylotrupes gideon (Linnaeus, 1767)"},
+            {"종고유ID": "3", "학명": "Xylotrupes gideon L., 1767"},
+        ]
+
+        ranked = self.editor.rank_species_matches(
+            candidates, "  Xylotrupes   gideon (LINNAEUS, 1767) "
+        )
+
+        self.assertEqual(ranked[0]["종고유ID"], "2")
+        self.assertEqual(candidates[0]["종고유ID"], "1")
+
+    def test_scientific_candidate_order_is_preserved_without_full_input(self):
+        candidates = [
+            {"종고유ID": "1", "학명": "Xylotrupes gideon"},
+            {"종고유ID": "2", "학명": "Xylotrupes gideon (Linnaeus, 1767)"},
+        ]
+
+        self.assertIs(self.editor.rank_species_matches(candidates, ""), candidates)
+
     def test_real_row_selection_and_save_preserve_project_numbering(self):
         for specimen in (False, True):
             with self.subTest(specimen=specimen):
