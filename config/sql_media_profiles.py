@@ -6,7 +6,8 @@ from copy import deepcopy
 def column(name, aliases=(), data_type="VARCHAR2", required=False, value=None, computed=None, length=None):
     return {"name": name, "aliases": list(aliases), "type": data_type,
             "required": required, "constant": value, "computed": computed,
-            "length": length, "length_unit": "BYTE", "source": None, "filename_extension": "", "folder_lookup": False}
+            "length": length, "length_unit": "BYTE", "source": None, "filename_extension": "",
+            "folder_lookup": False, "folder_lookup_mode": "none"}
 
 
 def image_profile(label, table, key, aliases, specimen=False):
@@ -62,11 +63,38 @@ def av_profile(video):
             "media_names": ["동영상", "관찰동영상", "video"] if video else ["사운드", "소리", "관찰소리", "sound", "audio"]}
 
 
+def representative_image_profile():
+    columns = [
+        column("SPECS_ESSNT_ID", ("종고유ID",), "NUMBER", True),
+        column("IMAGE_SEQ", data_type="NUMBER", required=True, computed="sequence"),
+        column("IMAGE_TPCD", ("이미지구분코드",), required=True, value="03"),
+        column("STORE_FILE_NM", ("파일명", "저장파일명"), required=True),
+        column("ORGIL_FILE_NM", ("원본파일명",)),
+        column("FILE_MGNTD", ("파일크기",), "NUMBER"),
+        column("FILE_STORE_CRSE", required=True, computed="nas"),
+    ]
+    return {
+        "label": "대표이미지",
+        "table": "TB_SBD_SPECS_IMAGE_INFO",
+        "key": "SPECS_ESSNT_ID",
+        "sequence": "IMAGE_SEQ",
+        "sequence_mode": "max_per_key",
+        "sequence_value": "1",
+        "sequence_confirmed": True,
+        # The table schema does not define the physical NAS root. Require the
+        # operator to enter the confirmed path instead of inventing one.
+        "nas_template": "",
+        "columns": columns,
+        "media_names": ["이미지", "대표이미지", "종대표이미지", "representative image"],
+    }
+
+
 PROFILES = {
     "observation_image": image_profile("관찰이미지", "TB_SBD_OBSRV_IMAGE_INFO", "OBSRV_INFO_SEQ", ("관찰정보순번",)),
     "observation_video": av_profile(True),
     "observation_sound": av_profile(False),
     "specimen_image": image_profile("표본이미지", "TB_SBD_SMPL_IMAGE_INFO", "SMPL_INFO_SEQ", ("표본정보순번",), True),
+    "representative_image": representative_image_profile(),
 }
 
 # Confirmed schema supplied by the user; shared by defaults and saved mappings.
@@ -75,7 +103,7 @@ for profile in PROFILES.values():
         name = item["name"]
         if name in ("OBSRV_INFO_SEQ", "SMPL_INFO_SEQ"):
             item.update(type="CHAR", length=20)
-        elif name == "IMAGE_SEQ":
+        elif name == "IMAGE_SEQ" and item["type"] != "NUMBER":
             item.update(type="CHAR", length=1)
         elif name == "LVBNG_SOUND_USE_YN":
             item.update(type="CHAR", length=1)

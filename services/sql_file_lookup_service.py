@@ -24,6 +24,7 @@ class MediaFileIndex:
         if not self.root.is_dir():
             raise ValueError("파일명 매칭 폴더를 찾을 수 없습니다.")
         self.by_stem = defaultdict(list)
+        self.by_name = defaultdict(list)
         def failed(error):
             raise ValueError(f"매칭 폴더를 읽지 못했습니다: {error}") from error
         for root, directories, files in os.walk(self.root, onerror=failed, followlinks=False):
@@ -33,11 +34,44 @@ class MediaFileIndex:
                 path = Path(root) / name
                 if path.is_file() and not path.is_symlink():
                     self.by_stem[path.stem.casefold()].append(path)
+                    self.by_name[path.name.casefold()].append(path)
             if not recursive:
                 break
 
     def filename(self, database_number, kind, column):
         return self.filepath(database_number, kind, column).name
+
+    def filename_from_name(self, filename, kind, column):
+        return self.filepath_from_name(filename, kind, column).name
+
+    def filepath_from_name(self, filename, kind, column):
+        if isinstance(filename, MissingFormulaValue):
+            raise ValueError("파일명 매칭용 수식을 엑셀에서 재계산해 주세요.")
+        name = normalize_text(filename)
+        if not name:
+            raise ValueError(f"{column['name']}: 폴더에서 찾을 파일명이 없습니다.")
+        if name in (".", "..") or "/" in name or "\\" in name or re.search(r"[\r\n]", name):
+            raise ValueError(f"{column['name']}: 경로가 아닌 파일명만 지정해 주세요.")
+        group = "image" if column["name"] == "LVBNG_MVPCT_RPRSN_IMAGE" or "image" in kind else (
+            "video" if kind == "observation_video" else "sound")
+        extensions = MEDIA_EXTENSIONS[group]
+        chosen = str(column.get("filename_extension") or "").strip().lower()
+        if chosen:
+            chosen = chosen if chosen.startswith(".") else "." + chosen
+            if not re.fullmatch(r"\.[a-z0-9]{1,12}", chosen) or chosen not in extensions:
+                raise ValueError(f"{column['name']}: 선택한 미디어 유형에 맞는 확장자를 지정해 주세요.")
+            extensions = {chosen}
+        suffix = Path(name).suffix.lower()
+        if suffix:
+            candidates = [path for path in self.by_name.get(name.casefold(), []) if path.suffix.lower() in extensions]
+        else:
+            candidates = [path for path in self.by_stem.get(name.casefold(), []) if path.suffix.lower() in extensions]
+        if not candidates:
+            raise ValueError(f"파일명 '{name}'과 일치하는 {group} 파일이 없습니다.")
+        if len(candidates) != 1:
+            names = ", ".join(str(path.relative_to(self.root)) for path in sorted(candidates)[:5])
+            raise ValueError(f"파일명 '{name}'의 후보가 {len(candidates)}개입니다: {names}. 폴더나 확장자를 좁혀 주세요.")
+        return candidates[0]
 
     def image_filepaths(self, database_number, column):
         """Return db_no, db_no_1, db_no_2... images in numeric suffix order."""

@@ -56,7 +56,7 @@ class SQLGenerationTests(unittest.TestCase):
             for col in profile["columns"]:
                 if col["type"] in ("CHAR", "VARCHAR2"):
                     self.assertGreater(col["length"], 0, (kind, col["name"]))
-            if "image" not in kind:
+            if kind not in ("observation_image", "specimen_image"):
                 continue
             header = "관찰정보순번" if kind == "observation_image" else "표본정보순번"
             row = record("이미지", **{header: "OBSR_000000000764001", "기관코드": "00123"})
@@ -138,7 +138,7 @@ class SQLGenerationTests(unittest.TestCase):
                     self.assertEqual(seq["type"], "CHAR")
                     self.assertEqual(seq["length"], 1)
 
-    def test_all_four_table_profiles_and_image_fixed_rules(self):
+    def test_all_media_table_profiles_and_sequence_rules(self):
         for kind in PROFILES:
             row = record("이미지" if "image" in kind else "동영상" if "video" in kind else "사운드")
             profile = profile_for(kind, row)
@@ -148,15 +148,64 @@ class SQLGenerationTests(unittest.TestCase):
             self.assertTrue(result.sql.endswith(";"))
             self.assertNotIn("\n", result.sql)
             self.assertNotIn("\r", result.sql)
-            if "image" in kind:
+            if kind in ("observation_image", "specimen_image"):
                 self.assertEqual(result.sequence, "1")
                 self.assertIn("'03'", result.sql)
                 self.assertNotIn("MAX(", result.sql)
             else:
-                self.assertIn(f"NVL(MAX({profile['sequence']}), 0) + 1", result.sql)
+                self.assertIn(f"COALESCE(MAX({profile['sequence']}), 0) + 1", result.sql)
                 self.assertIn("WHERE SPECS_ESSNT_ID = 29848", result.sql)
-                self.assertIn("'narisorg'", result.sql)
-                self.assertIn("SYSDATE", result.sql)
+                if kind in ("observation_video", "observation_sound"):
+                    self.assertIn("'narisorg'", result.sql)
+                    self.assertIn("NOW()", result.sql)
+
+    def test_representative_image_uses_species_table_and_next_sequence(self):
+        row = record("대표이미지")
+        profile = profile_for("representative_image", row)
+
+        result = generate_sql(sheet_of(row), profile)[0]
+
+        self.assertEqual(result.status, "SUCCESS", result.error)
+        self.assertIn("INSERT INTO TB_SBD_SPECS_IMAGE_INFO", result.sql)
+        self.assertIn("COALESCE(MAX(IMAGE_SEQ), 0) + 1", result.sql)
+        self.assertIn("CASE WHEN COALESCE(MAX(IMAGE_SEQ), 0) = 0 THEN '03' ELSE '01' END", result.sql)
+        self.assertIn("WHERE SPECS_ESSNT_ID = 29848", result.sql)
+        self.assertIn("'/NAS/test/images/'", result.sql)
+        image_seq = next(col for col in profile["columns"] if col["name"] == "IMAGE_SEQ")
+        self.assertEqual(image_seq["type"], "NUMBER")
+
+    def test_representative_image_folder_can_match_excel_filename(self):
+        with tempfile.TemporaryDirectory() as folder:
+            actual = Path(folder) / "Species-Photo.JPG"
+            actual.write_bytes(b"image")
+            row = record("대표이미지", 파일명="species-photo.jpg", 데이터베이스번호="DOES-NOT-MATCH")
+            profile = profile_for("representative_image", row)
+            profile["media_lookup_dir"] = folder
+            store = next(col for col in profile["columns"] if col["name"] == "STORE_FILE_NM")
+            store.update(folder_lookup=True, folder_lookup_mode="filename")
+
+            result = generate_sql(sheet_of(row), profile)[0]
+
+            self.assertEqual(result.status, "SUCCESS", result.error)
+            self.assertEqual(result.filename, "Species-Photo.JPG")
+            self.assertIn("'Species-Photo.JPG'", result.sql)
+
+    def test_representative_image_filename_match_rejects_duplicate_candidates(self):
+        with tempfile.TemporaryDirectory() as folder:
+            for subfolder in ("one", "two"):
+                target = Path(folder) / subfolder
+                target.mkdir()
+                (target / "same.jpg").write_bytes(b"image")
+            row = record("대표이미지", 파일명="same.jpg")
+            profile = profile_for("representative_image", row)
+            profile["media_lookup_dir"] = folder
+            store = next(col for col in profile["columns"] if col["name"] == "STORE_FILE_NM")
+            store.update(folder_lookup=True, folder_lookup_mode="filename")
+
+            result = generate_sql(sheet_of(row), profile)[0]
+
+            self.assertEqual(result.status, "ERROR")
+            self.assertIn("후보가 2개", result.error)
 
     def test_video_thumbnail_description_escaping_duration_and_nas(self):
         row = record()

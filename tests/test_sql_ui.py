@@ -109,14 +109,14 @@ class SQLUITests(unittest.TestCase):
             tab.close()
 
     def test_mapping_dialog_exposes_required_thumbnail_and_unknown_schema(self):
-        for kind in ("observation_image", "specimen_image", "observation_video", "observation_sound"):
+        for kind in ("observation_image", "specimen_image", "observation_video", "observation_sound", "representative_image"):
             profile = auto_map_profile(default_profile(kind), ["종고유ID", "파일명", "썸네일 파일명"])
             dialog = SQLMappingDialog(profile, ["종고유ID", "파일명", "썸네일 파일명"])
             try:
                 result = dialog.values()
                 self.assertTrue(result["schema_confirmed"])
                 self.assertEqual(result["table"], profile["table"])
-                if "image" in kind:
+                if kind in ("observation_image", "specimen_image"):
                     self.assertEqual(result["sequence_value"], "1")
                     seq_index = next(i for i, col in enumerate(result["columns"]) if col["name"] == "IMAGE_SEQ")
                     seq = result["columns"][seq_index]
@@ -124,6 +124,11 @@ class SQLUITests(unittest.TestCase):
                     self.assertTrue(all(not control.isEnabled() for control in dialog.controls[seq_index]))
                     expected_codes = ["01", "03"] if kind == "observation_image" else ["03"]
                     self.assertEqual(result["value_codes"], expected_codes)
+                if kind == "representative_image":
+                    seq = next(col for col in result["columns"] if col["name"] == "IMAGE_SEQ")
+                    self.assertEqual(seq["type"], "NUMBER")
+                    self.assertEqual(result["sequence_mode"], "max_per_key")
+                    self.assertFalse(dialog.seq_mode.isEnabled())
                 if kind == "observation_video":
                     thumb = next(col for col in result["columns"] if col["name"] == "LVBNG_MVPCT_RPRSN_IMAGE")
                     self.assertEqual(thumb["length"], 100)
@@ -189,6 +194,27 @@ class SQLUITests(unittest.TestCase):
             try:
                 self.assertTrue(restored.lookup_controls["STORE_FILE_NM"].currentData())
                 self.assertEqual(restored.lookup_folder.text(), str(self.root))
+            finally:
+                restored.close()
+        finally:
+            dialog.close()
+
+    def test_representative_image_exposes_and_saves_filename_folder_matching(self):
+        headers = ["종고유ID", "파일명"]
+        profile = auto_map_profile(default_profile("representative_image"), headers)
+        dialog = SQLMappingDialog(profile, headers)
+        try:
+            lookup = dialog.lookup_controls["STORE_FILE_NM"]
+            self.assertGreaterEqual(lookup.findData("filename"), 0)
+            lookup.setCurrentIndex(lookup.findData("filename"))
+            result = dialog.values()
+            store = next(col for col in result["columns"] if col["name"] == "STORE_FILE_NM")
+            self.assertTrue(store["folder_lookup"])
+            self.assertEqual(store["folder_lookup_mode"], "filename")
+            self.assertEqual(store["source"], "파일명")
+            restored = SQLMappingDialog(result, headers)
+            try:
+                self.assertEqual(restored.lookup_controls["STORE_FILE_NM"].currentData(), "filename")
             finally:
                 restored.close()
         finally:

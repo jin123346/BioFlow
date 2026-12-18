@@ -7,7 +7,7 @@ from PySide6.QtWidgets import (
     QCheckBox, QComboBox, QDialog, QDialogButtonBox, QFormLayout, QHeaderView, QHBoxLayout,
     QLabel, QLineEdit, QPushButton, QScrollArea, QSpinBox, QTableWidget, QTableWidgetItem, QTabWidget, QVBoxLayout, QWidget,
 )
-from services.sql_generation_service import FILENAME_COLUMNS, apply_image_sequence_rule, mapped_value, mapped_nas_path, number, filter_row
+from services.sql_generation_service import FILENAME_COLUMNS, LINKED_IMAGE_KINDS, apply_image_sequence_rule, mapped_value, mapped_nas_path, number, filter_row
 from services.sql_file_lookup_service import MediaFileIndex
 from ui.widgets.recent_file_dialog import RecentFileDialog as QFileDialog
 
@@ -34,7 +34,7 @@ class SQLMappingDialog(QDialog):
         self.resize(1150, 800)
         layout = QVBoxLayout(self)
         layout.addWidget(QLabel(f"대상 테이블: {profile['table']}"))
-        hint = QLabel("DB 타입과 최대 길이는 제공된 스키마로 고정됩니다. 관찰·표본 이미지는 각각 관찰정보순번·표본정보순번을 연결 키로 사용합니다.")
+        hint = QLabel("DB 타입과 최대 길이는 제공된 스키마로 고정됩니다. 관찰·표본 이미지는 각각 관찰정보순번·표본정보순번을, 대표이미지는 종고유ID를 연결 키로 사용합니다.")
         hint.setWordWrap(True)
         layout.addWidget(hint)
         self.filter_notice = QLabel()
@@ -102,7 +102,7 @@ class SQLMappingDialog(QDialog):
                 source.setCurrentIndex(0)
                 source.setEnabled(False)
                 constant.setEnabled(False)
-                constant.setPlaceholderText({"nas": "NAS 경로 설정 사용", "sysdate": "SYSDATE", "null": "NULL"}.get(computed, "narisorg"))
+                constant.setPlaceholderText({"nas": "NAS 경로 설정 사용", "sysdate": "NOW()", "null": "NULL"}.get(computed, "narisorg"))
             if computed == "sequence":
                 constant.setEnabled(False)
                 constant.setPlaceholderText("SEQ 규칙 설정 사용")
@@ -121,23 +121,29 @@ class SQLMappingDialog(QDialog):
             extension.addItems(["", ".jpg", ".jpeg", ".png", ".tif", ".tiff", ".heic", ".mp4", ".mov", ".avi", ".mp3", ".wav", ".m4a", ".flac", ".ogg", ".3gp"])
             extension.setCurrentText(column.get("filename_extension") or "")
             extension.lineEdit().setPlaceholderText("추가 안 함")
-            extension.setToolTip("DB 번호를 파일명으로 매핑할 때 확장자를 지정하세요. 비워두면 그대로 사용하며, 기존 확장자가 있으면 유지합니다.")
+            extension.setToolTip("DB 번호나 파일명으로 폴더를 매칭할 때 확장자를 지정하세요. 비워두면 그대로 사용하며, 기존 확장자가 있으면 유지합니다.")
             extension.setEnabled(column["name"] in FILENAME_COLUMNS)
             self.mapping.setCellWidget(row, 7, extension)
             self.extension_controls[column["name"]] = extension
             lookup = QComboBox()
-            lookup.addItem("엑셀 / 고정값", False)
-            lookup.addItem("폴더 ↔ DB 번호", True)
-            lookup.setCurrentIndex(1 if column.get("folder_lookup") else 0)
+            lookup.addItem("엑셀 / 고정값", "none")
+            lookup.addItem("폴더 ↔ DB 번호", "database_number")
+            if profile["kind"] == "representative_image":
+                lookup.addItem("폴더 ↔ 파일명", "filename")
+            saved_lookup_mode = column.get("folder_lookup_mode") or "none"
+            if column.get("folder_lookup") and saved_lookup_mode == "none":
+                saved_lookup_mode = "database_number"
+            lookup.setCurrentIndex(max(0, lookup.findData(saved_lookup_mode)))
             lookup.setEnabled(column["name"] in FILENAME_COLUMNS)
             if column["name"] in FILENAME_COLUMNS:
-                source.setEnabled(not lookup.currentData())
-                constant.setEnabled(not lookup.currentData())
+                source.setEnabled(lookup.currentData() != "database_number")
+                constant.setEnabled(lookup.currentData() != "database_number")
                 lookup.currentIndexChanged.connect(
                     lambda _, combo=lookup, source=source, constant=constant:
-                    (source.setEnabled(not combo.currentData()), constant.setEnabled(not combo.currentData()))
+                    (source.setEnabled(combo.currentData() != "database_number"),
+                     constant.setEnabled(combo.currentData() != "database_number"))
                 )
-            lookup.setToolTip("폴더 모드는 엑셀 DB 번호와 확장자를 제외한 파일명을 대조합니다. 후보가 여러 개면 오류로 표시하며, 확장자 옵션은 후보를 좁히는 데 사용합니다.")
+            lookup.setToolTip("DB 번호 또는 매핑한 파일명으로 폴더를 검색합니다. 후보가 여러 개면 오류로 표시하며, 확장자 옵션은 후보를 좁히는 데 사용합니다.")
             self.mapping.setCellWidget(row, 8, lookup)
             self.lookup_controls[column["name"]] = lookup
         mapping_layout.addWidget(self.mapping)
@@ -152,12 +158,12 @@ class SQLMappingDialog(QDialog):
         self.organization_code.setPlaceholderText("기관코드 컬럼을 매핑하지 않을 때 사용")
         form.addRow("기관코드 컬럼", self.organization_column)
         form.addRow("고정 기관코드", self.organization_code)
-        if "image" in profile["kind"]:
+        if profile["kind"] in LINKED_IMAGE_KINDS:
             self.organization_column.setEnabled(False)
             self.organization_code.clear()
             self.organization_code.setEnabled(False)
             self.organization_code.setPlaceholderText("엑셀의 기관코드 컬럼 사용")
-        hint = QLabel("치환값: {SPECS_ESSNT_ID}, {OBSRV_INFO_SEQ}, {SMPL_INFO_SEQ}, {기관코드}. 이미지는 엑셀의 기관코드 컬럼 값을 사용합니다. 로컬 파일 이동·복사 및 NAS 접속은 수행하지 않습니다.")
+        hint = QLabel("치환값: {SPECS_ESSNT_ID}, {OBSRV_INFO_SEQ}, {SMPL_INFO_SEQ}, {기관코드}. 관찰·표본 이미지는 엑셀의 기관코드 컬럼 값을 사용합니다. 로컬 파일 이동·복사 및 NAS 접속은 수행하지 않습니다.")
         hint.setWordWrap(True)
         form.addRow(hint)
         self.type_column = choices(headers, profile.get("type_column"))
@@ -187,7 +193,7 @@ class SQLMappingDialog(QDialog):
         self.seq_confirmed.setChecked(profile.get("sequence_confirmed", False))
         self.seq_mode.currentIndexChanged.connect(lambda: self.seq_confirmed.setChecked(False))
         self.seq_value.textEdited.connect(lambda: self.seq_confirmed.setChecked(False))
-        if profile["kind"] in ("observation_image", "specimen_image"):
+        if profile["kind"] in ("observation_image", "specimen_image", "representative_image"):
             self.seq_mode.setEnabled(False)
             self.seq_value.setReadOnly(True)
             self.seq_confirmed.setEnabled(False)
@@ -265,7 +271,7 @@ class SQLMappingDialog(QDialog):
             try:
                 key_col = next(col for col in profile["columns"] if col["name"] == profile["key"])
                 value = mapped_value(key_col, row)
-                key = str(value).strip() if value is not None and "image" in profile["kind"] else number(value, True) or ""
+                key = str(value).strip() if value is not None and profile["kind"] in LINKED_IMAGE_KINDS else number(value, True) or ""
                 if not key:
                     raise ValueError("연결 키가 비어 있습니다.")
             except ValueError as exc:
@@ -279,12 +285,19 @@ class SQLMappingDialog(QDialog):
                 if col["name"] not in FILENAME_COLUMNS:
                     continue
                 filename, local, destination, problems = "", "", "", list(errors)
-                mode = "폴더 ↔ DB 번호" if col.get("folder_lookup") else (col.get("source") or "고정값")
+                lookup_mode = col.get("folder_lookup_mode") or "none"
+                if col.get("folder_lookup") and lookup_mode == "none":
+                    lookup_mode = "database_number"
+                mode = ({"database_number": "폴더 ↔ DB 번호", "filename": "폴더 ↔ 파일명"}.get(lookup_mode)
+                        or col.get("source") or "고정값")
                 try:
                     if col.get("folder_lookup"):
                         if index_error:
                             raise ValueError(index_error)
-                        if profile["kind"] == "observation_image":
+                        if lookup_mode == "filename":
+                            path = index.filepath_from_name(mapped_value(col, row), profile["kind"], col)
+                            filename, local = path.name, str(path)
+                        elif profile["kind"] == "observation_image":
                             paths = index.image_filepaths(dbno, col)
                             filename = ", ".join(path.name for path in paths)
                             local = "\n".join(str(path) for path in paths)
@@ -326,7 +339,9 @@ class SQLMappingDialog(QDialog):
                           type=data_type.currentText(), length=length.value() or None,
                           length_unit=unit.currentText(), required=required.isChecked())
             column["filename_extension"] = self.extension_controls[column["name"]].currentText().strip() if column["name"] in FILENAME_COLUMNS else ""
-            column["folder_lookup"] = bool(self.lookup_controls[column["name"]].currentData()) if column["name"] in FILENAME_COLUMNS else False
+            lookup_mode = self.lookup_controls[column["name"]].currentData() if column["name"] in FILENAME_COLUMNS else "none"
+            column["folder_lookup_mode"] = lookup_mode
+            column["folder_lookup"] = lookup_mode != "none"
         result.update(nas_template=self.nas.text().strip(),
                       organization_code_column=self.organization_column.currentData(), organization_code=self.organization_code.text().strip(),
                       type_column=self.type_column.currentData(),

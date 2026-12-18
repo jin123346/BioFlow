@@ -16,6 +16,7 @@ from utils.text_utils import normalize_text
 
 
 FILENAME_COLUMNS = {"STORE_FILE_NM", "ORGIL_FILE_NM", "PH500_FILE_NM", "PH192_FILE_NM", "LVBNG_MVPCT_RPRSN_IMAGE"}
+LINKED_IMAGE_KINDS = {"observation_image", "specimen_image"}
 
 
 @dataclass
@@ -41,7 +42,7 @@ def header_key(value):
 
 def apply_image_sequence_rule(profile):
     """Keep confirmed fixed rules independent of stale saved mappings."""
-    if profile["kind"] in ("observation_image", "specimen_image"):
+    if profile["kind"] in LINKED_IMAGE_KINDS:
         expected = PROFILES[profile["kind"]]
         old_key = profile["key"]
         # Canonical image table names are schema facts, not user mappings.
@@ -68,6 +69,21 @@ def apply_image_sequence_rule(profile):
             if column["name"] == "IMAGE_TPCD" and profile["kind"] == "observation_image":
                 column.update(source=None, constant="03", required=True, computed=None,
                               folder_lookup=False, filename_extension="")
+    if profile["kind"] == "representative_image":
+        profile.update(
+            sequence_mode="max_per_key",
+            sequence_value="1",
+            sequence_confirmed=True,
+            value_codes=["03"],
+            use_codes_confirmed=True,
+        )
+        for column in profile["columns"]:
+            if column["name"] == "IMAGE_SEQ":
+                column.update(source=None, constant=None, type="NUMBER", length=None, required=True,
+                              computed="sequence", folder_lookup=False, filename_extension="")
+            elif column["name"] == "IMAGE_TPCD":
+                column.update(source=None, constant="03", required=True, computed=None,
+                              folder_lookup=False, filename_extension="")
     if profile["kind"] in ("observation_video", "observation_sound"):
         profile.update(use_codes=["Y"], use_codes_confirmed=True)
         use_column = "LVBNG_MVPCT_USE_YN" if profile["kind"] == "observation_video" else "LVBNG_SOUND_USE_YN"
@@ -77,7 +93,7 @@ def apply_image_sequence_rule(profile):
                               folder_lookup=False, filename_extension="")
     expected = PROFILES[profile["kind"]]
     # Add newly confirmed columns while retaining the user's source mappings.
-    if "image" in profile["kind"] and not any(c["name"] == "FILE_DTL_CONT" for c in profile["columns"]):
+    if profile["kind"] in LINKED_IMAGE_KINDS and not any(c["name"] == "FILE_DTL_CONT" for c in profile["columns"]):
         profile["columns"].append(deepcopy(expected["columns"][-1]))
     schema = {c["name"]: c for c in expected["columns"]}
     for col in profile["columns"]:
@@ -108,7 +124,7 @@ def auto_map_profile(profile, headers):
                          ("organization_code_column", "기관코드")):
         if profile.get(field) not in headers:
             profile[field] = lookup.get(header_key(alias))
-    if "image" in profile["kind"]:
+    if profile["kind"] in LINKED_IMAGE_KINDS:
         profile["organization_code_column"] = lookup.get(header_key("기관코드"))
     if not profile.get("database_number_column"):
         profile["database_number_column"] = lookup.get(header_key("이전데이터베이스번호"))
@@ -194,9 +210,9 @@ def mapped_nas_path(profile, row, key):
     template = profile["nas_template"]
     if "{기관코드}" in template:
         source = profile.get("organization_code_column")
-        if "image" in profile["kind"]:
+        if profile["kind"] in LINKED_IMAGE_KINDS:
             source = next((header for header in row if header_key(header) == header_key("기관코드")), None)
-        value = row.get(source) if source else (None if "image" in profile["kind"] else profile.get("organization_code"))
+        value = row.get(source) if source else (None if profile["kind"] in LINKED_IMAGE_KINDS else profile.get("organization_code"))
         if isinstance(value, MissingFormulaValue):
             raise ValueError("기관코드 수식을 엑셀에서 재계산 후 저장해 주세요.")
         code = normalize_text(value)
@@ -330,7 +346,8 @@ def generate_sql(sheet, profile):
     work_rows = [(excel_row, row, {}) for excel_row, row in sheet.rows]
     expanded_observation_images = False
     if profile["kind"] == "observation_image" and file_index is not None:
-        lookup_columns = [column for column in profile["columns"] if column.get("folder_lookup")]
+        lookup_columns = [column for column in profile["columns"] if column.get("folder_lookup")
+                          and column.get("folder_lookup_mode", "database_number") != "filename"]
         primary_lookup = next((column for column in lookup_columns if column["name"] == "STORE_FILE_NM"), None)
         if primary_lookup is not None:
             expanded = []
@@ -370,9 +387,15 @@ def generate_sql(sheet, profile):
                         raise ValueError("폴더 파일명 매칭은 파일명 컬럼에서만 사용할 수 있습니다.")
                     if file_overrides.get("__lookup_error__"):
                         raise ValueError(file_overrides["__lookup_error__"])
-                    raw[col["name"]] = file_overrides.get(col["name"]) or file_index.filename(
-                        row.get(profile.get("database_number_column")), profile["kind"], col
-                    )
+                    lookup_mode = col.get("folder_lookup_mode") or "database_number"
+                    if lookup_mode == "filename":
+                        raw[col["name"]] = file_index.filename_from_name(
+                            mapped_value(col, row), profile["kind"], col
+                        )
+                    else:
+                        raw[col["name"]] = file_overrides.get(col["name"]) or file_index.filename(
+                            row.get(profile.get("database_number_column")), profile["kind"], col
+                        )
                 else:
                     raw[col["name"]] = mapped_value(col, row)
             except ValueError as exc:
@@ -380,7 +403,7 @@ def generate_sql(sheet, profile):
                 detail = str(exc)
                 errors.append(detail if detail.startswith(f"{col['name']}:") else f"{col['name']}: {detail}")
         try:
-            result.key = normalize_text(raw.get(key)) if "image" in profile["kind"] else number(raw.get(key), True) or ""
+            result.key = normalize_text(raw.get(key)) if profile["kind"] in LINKED_IMAGE_KINDS else number(raw.get(key), True) or ""
             if not result.key:
                 raise ValueError(f"{key}: 필수 연결 키 누락. 다른 ID로 대신할 수 없습니다.")
         except ValueError as exc:
@@ -392,7 +415,11 @@ def generate_sql(sheet, profile):
         if mode == "fixed":
             raw[sequence] = profile.get("sequence_value")
         elif mode == "max_per_key":
-            expressions[sequence] = f"NVL(MAX({sequence}), 0) + 1"
+            expressions[sequence] = f"COALESCE(MAX({sequence}), 0) + 1"
+            if profile["kind"] == "representative_image":
+                expressions["IMAGE_TPCD"] = (
+                    f"CASE WHEN COALESCE(MAX({sequence}), 0) = 0 THEN '03' ELSE '01' END"
+                )
         elif mode == "increment_per_key":
             ordinal = observation_image_counts[result.key] + 1
             raw[sequence] = str(ordinal)
@@ -432,7 +459,7 @@ def generate_sql(sheet, profile):
                 expressions[name] = "NULL"
                 continue
             if col.get("computed") == "sysdate":
-                expressions[name] = "SYSDATE"
+                expressions[name] = "NOW()"
                 continue
             if name in expressions:
                 continue
