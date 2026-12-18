@@ -3,12 +3,19 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 from PySide6.QtWidgets import QApplication, QCheckBox, QLineEdit, QTableWidget, QTableWidgetItem, QWidget
 
-from services.media_storage_service import copy_database_media, find_media_tool
+from services.media_storage_service import (
+    compress_video_for_upload,
+    copy_database_media,
+    find_media_tool,
+    store_unmapped_videos,
+    write_video_process_report,
+)
 from ui.tabs.upload_tab import ROW_COLUMNS, SPECIMEN_ROW_COLUMNS, UploadTab
 
 
@@ -76,6 +83,57 @@ class MediaExportTests(unittest.TestCase):
                 copy_database_media(source, root / "out", "DB100")
             self.assertEqual(saved.read_bytes(), b"photo one")
             self.assertFalse((root / "out" / "DB100_2.jpg").exists())
+
+    def test_unmapped_video_is_compressed_under_species_without_changing_source(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            source_dir = root / "original"
+            output_dir = root / "upload"
+            source_dir.mkdir()
+            source = source_dir / "DB100.MOV"
+            source.write_bytes(b"immutable original video")
+
+            def fake_compress(_ffmpeg, input_path, output_path):
+                self.assertEqual(Path(input_path), source)
+                Path(output_path).write_bytes(b"compressed video")
+                return SimpleNamespace(returncode=0, stderr="")
+
+            def fake_thumbnail(_ffmpeg, input_path, output_path):
+                self.assertEqual(Path(input_path).read_bytes(), b"compressed video")
+                Path(output_path).write_bytes(b"thumbnail")
+                return SimpleNamespace(returncode=0, stderr="")
+
+            records = [{"_row_index": 7, "종고유ID": "12345", "데이터베이스번호": "DB100"}]
+            with patch("services.media_storage_service.compress_video_for_upload", side_effect=fake_compress), \
+                 patch("services.media_storage_service.create_upload_thumbnail", side_effect=fake_thumbnail):
+                results = store_unmapped_videos(records, source_dir, output_dir, "ffmpeg")
+
+            saved = output_dir / "12345" / "DB100.mp4"
+            thumbnail = output_dir / "12345" / "DB100.jpg"
+            self.assertEqual(results[0]["status"], "OK")
+            self.assertEqual(results[0]["row_index"], 7)
+            self.assertEqual(saved.read_bytes(), b"compressed video")
+            self.assertEqual(thumbnail.read_bytes(), b"thumbnail")
+            self.assertEqual(source.read_bytes(), b"immutable original video")
+            self.assertEqual(list(source_dir.iterdir()), [source])
+
+            report = write_video_process_report(output_dir / "process_report.csv", results)
+            self.assertTrue(report.is_file())
+            self.assertIn("DB100", report.read_text(encoding="utf-8-sig"))
+
+    def test_upload_compression_uses_reference_ffmpeg_settings(self):
+        with patch("services.media_storage_service._run_media_command") as run:
+            compress_video_for_upload("ffmpeg", "source.mov", "output.mp4")
+
+        command = run.call_args.args[0]
+        self.assertIn("scale=1280:-2", command)
+        self.assertEqual(command[command.index("-r") + 1], 24)
+        self.assertEqual(command[command.index("-crf") + 1], 28)
+        self.assertEqual(command[command.index("-preset") + 1], "fast")
+        self.assertEqual(command[command.index("-profile:v") + 1], "main")
+        self.assertEqual(command[command.index("-pix_fmt") + 1], "yuv420p")
+        self.assertEqual(command[command.index("-movflags") + 1], "+faststart")
+        self.assertEqual(command[command.index("-b:a") + 1], "128k")
 
     def test_cancel_destination_stops_export_without_copying(self):
         with tempfile.TemporaryDirectory() as folder:

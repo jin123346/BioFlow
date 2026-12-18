@@ -5,7 +5,7 @@ import hashlib, json, os, shutil, sqlite3
 from pathlib import Path
 import pandas as pd
 from config.paths import DATA_DIR, HISTORY_DIR, LOCAL_VERSION_FILE_PATH, LOCAL_VERSION_HISTORY_FILE_PATH, MASTER_DB_PATH, MASTER_DIR
-from utils.text_utils import normalize_text
+from utils.text_utils import is_unspecified_vernacular_name, normalize_text
 
 SCHEMA_VERSION = 1
 LOOKUP_COLUMNS = ("종학명정보ID", "종고유ID", "국명", "학명", "속명국문명", "종소명국문명", "분류체계명(국문)", "분류체계명(라틴)")
@@ -166,6 +166,9 @@ class SpeciesMasterService:
 
     def find_matches(self, korean="", scientific_key="", prefer_scientific=False):
         korean, scientific_key = normalize_text(korean), normalize_text(scientific_key).lower()
+        if is_unspecified_vernacular_name(korean):
+            korean = ""
+            prefer_scientific = True
         if not korean and not scientific_key: return []
         with closing(self.connect()) as db:
             db.row_factory = sqlite3.Row

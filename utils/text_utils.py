@@ -2,6 +2,8 @@ from utils.excel_utils import safe_int
 import re
 import pandas as pd
 
+UNSPECIFIED_VERNACULAR_NAMES = frozenset({"국명미지정", "국명미정"})
+
 def normalize_text(value) -> str:
     if value is None or pd.isna(value):
         return ""
@@ -21,6 +23,10 @@ def normalize_text(value) -> str:
         return ""
 
     return text
+
+def is_unspecified_vernacular_name(value: object) -> bool:
+    """Return whether a vernacular name must be ignored for species matching."""
+    return normalize_text(value) in UNSPECIFIED_VERNACULAR_NAMES
 
 def normalize_scientific_name(value: object) -> str:
     text = normalize_text(value)

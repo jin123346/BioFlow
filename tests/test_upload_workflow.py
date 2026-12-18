@@ -72,6 +72,20 @@ class UploadWorkflowTests(unittest.TestCase):
 
         self.assertIs(self.editor.rank_species_matches(candidates, ""), candidates)
 
+    def test_unspecified_korean_name_uses_scientific_name_in_memory_lookup(self):
+        first = {"종고유ID": "1", "국명": "국명미지정", "학명": "Species alpha"}
+        second = {"종고유ID": "2", "국명": "국명미지정", "학명": "Species beta"}
+        self.editor._species_database_available = False
+        self.editor.species_name_lookup = {"국명미지정": [first, second]}
+        self.editor.species_scientific_lookup = {
+            "species alpha": [first],
+            "species beta": [second],
+        }
+
+        matches = self.editor.find_species_matches("국명미지정", "Species beta")
+
+        self.assertEqual([match["종고유ID"] for match in matches], ["2"])
+
     def test_real_row_selection_and_save_preserve_project_numbering(self):
         for specimen in (False, True):
             with self.subTest(specimen=specimen):

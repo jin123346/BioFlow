@@ -28,7 +28,7 @@ from services.species_master_service import SpeciesMasterService
 from services.classification_service import ClassificationService, RANK_FIELDS, import_reference_excel, read_version
 from services.species_sql_service import NEW_ID_COLUMN, export_species_outputs
 from ui.tabs.upload_tab import ROW_COLUMNS
-from utils.text_utils import clean_master_value, normalize_text
+from utils.text_utils import clean_master_value, is_unspecified_vernacular_name, normalize_text
 
 TEMPLATE_COLUMNS = [
     "기존ID값",
@@ -709,6 +709,8 @@ class SpeciesReviewTab(QWidget):
 
         korean_name = normalize_text(korean_name)
         scientific_name = normalize_text(scientific_name)
+        if is_unspecified_vernacular_name(korean_name):
+            korean_name = ""
 
         self._ensure_name_indexes(master_df)
         matches = {}

@@ -60,7 +60,13 @@ from services.species_master_service import SpeciesMasterService
 from services.map_preview_service import publish_map_preview
 from services.final_excel_service import write_final_template
 from services.gbif_excel_service import write_gbif_template
-from services.media_storage_service import copy_database_media, find_media_tool, media_destination
+from services.media_storage_service import (
+    copy_database_media,
+    find_media_tool,
+    media_destination,
+    store_unmapped_videos,
+    write_video_process_report,
+)
 from services.media_metadata_service import ProbeResult, classify_media_file, duration_text, probe_media
 from services.coordinate_service import apply_coordinates, parse_coordinates
 from services.sorting_service import renumber_display_rows, sort_records
@@ -81,7 +87,7 @@ from ui.widgets.column_mapping_dialog import ColumnMappingDialog, apply_mapping,
 from ui.widgets.batch_apply_dialog import BatchApplyDialog
 from ui.widgets.coordinate_dialog import CoordinateDialog
 from ui.widgets.save_options_dialog import SaveOptionsDialog
-from utils.text_utils import normalize_text
+from utils.text_utils import is_unspecified_vernacular_name, normalize_text
 
 try:
     from PIL import ExifTags, Image
@@ -949,6 +955,8 @@ class UploadTab(QWidget):
         import_button.clicked.connect(self.load_rows_from_excel)
         thumbnail_button = QPushButton("동영상 미리보기 생성")
         thumbnail_button.clicked.connect(self.generate_video_thumbnails)
+        folder_video_button = QPushButton("폴더 동영상 압축 저장")
+        folder_video_button.clicked.connect(self.save_unmapped_videos_from_folder)
         korean_address_all_button = QPushButton("국문 위치 조회")
         korean_address_all_button.clicked.connect(self.fill_all_korean_addresses_from_latlon)
         english_address_all_button = QPushButton("영문 위치 조회")
@@ -974,6 +982,7 @@ class UploadTab(QWidget):
         save_layout.addWidget(export_button)
         save_layout.addWidget(import_button)
         save_layout.addWidget(thumbnail_button)
+        save_layout.addWidget(folder_video_button)
         save_layout.addWidget(species_project_all_button)
         save_layout.addWidget(all_address_button)
         save_layout.addWidget(korean_address_all_button)
@@ -2925,6 +2934,9 @@ html, body, #map {{ height: 100%; margin: 0; }}
             self.load_species_master_lookup()
 
     def find_species_matches(self, korean, scientific, prefer_scientific=False):
+        if is_unspecified_vernacular_name(korean):
+            korean = ""
+            prefer_scientific = True
         if getattr(self, "_species_database_available", False):
             matches = self.master_service.find_matches(
                 korean, self.scientific_name_key(scientific), prefer_scientific
@@ -4165,6 +4177,129 @@ html, body, #map {{ height: 100%; margin: 0; }}
             else:
                 failed += 1
         return success, skipped, failed + invalid, len(video_paths) + invalid
+
+    def save_unmapped_videos_from_folder(self):
+        """Store DB-numbered videos for rows imported without Excel media paths."""
+        deferred = getattr(self, "_defer_media_copy", False)
+        self._defer_media_copy = True
+        try:
+            self.sync_current_form_to_table()
+        finally:
+            self._defer_media_copy = deferred
+
+        records = []
+        for row in range(self.data_table.rowCount()):
+            values = {
+                field: self.data_table.item(row, column).text() if self.data_table.item(row, column) else ""
+                for column, field in enumerate(ROW_COLUMNS)
+            }
+            media_type = normalize_text(values.get("미디어타입"))
+            has_mapped_path = normalize_text(values.get("원본경로")) or normalize_text(values.get("파일경로"))
+            if media_type not in {"", "동영상"} or has_mapped_path:
+                continue
+            values["_row_index"] = row
+            records.append(values)
+
+        if not records:
+            QMessageBox.information(
+                self,
+                "폴더 동영상 압축 저장",
+                "원본경로와 파일경로가 모두 비어 있는 동영상 행이 없습니다.",
+            )
+            return
+
+        ffmpeg = find_media_tool("ffmpeg")
+        if not ffmpeg:
+            QMessageBox.warning(
+                self,
+                "폴더 동영상 압축 저장",
+                "동영상 압축에 필요한 ffmpeg를 찾지 못했습니다.",
+            )
+            return
+
+        source = QFileDialog.getExistingDirectory(self, "DB 번호 원본 동영상 폴더 선택", "")
+        if not source:
+            return
+        destination = QFileDialog.getExistingDirectory(
+            self,
+            "압축 동영상 저장 위치 선택 (엑셀 저장 위치와 별도)",
+            self.media_storage_dir or "",
+        )
+        if not destination:
+            return
+        if Path(source).resolve() == Path(destination).resolve():
+            QMessageBox.warning(
+                self,
+                "폴더 동영상 압축 저장",
+                "원본 보호를 위해 결과 저장 위치는 원본 동영상 폴더와 다르게 선택해 주세요.",
+            )
+            return
+
+        progress_dialog = QProgressDialog("동영상 압축 준비 중...", "취소", 0, len(records), self)
+        progress_dialog.setWindowModality(Qt.WindowModal)
+        progress_dialog.setMinimumDuration(0)
+
+        def update_progress(index, total, record):
+            db_number = normalize_text(record.get("데이터베이스번호")) or "DB 번호 없음"
+            progress_dialog.setValue(index)
+            progress_dialog.setLabelText(f"{db_number} 처리 중... ({index + 1}/{total})")
+            QApplication.processEvents()
+            return not progress_dialog.wasCanceled()
+
+        try:
+            results = store_unmapped_videos(records, source, destination, ffmpeg, update_progress)
+        except Exception as exc:
+            progress_dialog.close()
+            QMessageBox.critical(self, "폴더 동영상 압축 저장 실패", str(exc))
+            return
+        progress_dialog.setValue(len(records))
+
+        successful_statuses = {"OK", "SKIPPED_ALREADY_EXISTS"}
+        updated = 0
+        was_blocked = self.data_table.blockSignals(True)
+        try:
+            for result in results:
+                if result["status"] not in successful_statuses:
+                    continue
+                row = result["row_index"]
+                source_path = Path(result["source_video"])
+                saved_path = Path(result["compressed_video"])
+                updates = {
+                    "미디어타입": "동영상",
+                    "원본경로": str(source_path),
+                    "원본파일명": source_path.stem,
+                    "파일경로": str(saved_path),
+                    "파일명": saved_path.name,
+                    "동영상 파일명": saved_path.name,
+                }
+                for field, value in updates.items():
+                    self.data_table.setItem(row, ROW_COLUMNS.index(field), QTableWidgetItem(value))
+                updated += 1
+        finally:
+            self.data_table.blockSignals(was_blocked)
+
+        self.media_storage_dir = destination
+        report_path = write_video_process_report(Path(destination) / "process_report.csv", results)
+        current = self.current_data_row()
+        if current is not None:
+            self.load_selected_row_to_form()
+        self.refresh_location_validation(self.data_table, ROW_COLUMNS)
+        self.autosave_draft()
+
+        counts = {}
+        for result in results:
+            counts[result["status"]] = counts.get(result["status"], 0) + 1
+        missing = counts.get("MISSING_VIDEO", 0)
+        failed = len(results) - updated - missing
+        canceled = len(results) < len(records)
+        summary = (
+            f"대상 {len(records)}건 중 저장/기존 파일 적용 {updated}건, "
+            f"원본 미발견 {missing}건, 실패 {failed}건"
+            + (f", 취소로 미처리 {len(records) - len(results)}건" if canceled else "")
+            + f"\n\n처리 보고서: {report_path}"
+        )
+        self.set_save_status(summary.replace("\n\n", " · "))
+        QMessageBox.information(self, "폴더 동영상 압축 저장", summary)
 
     @staticmethod
     def safe_filename(value: str) -> str:

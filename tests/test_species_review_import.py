@@ -111,6 +111,19 @@ def test_current_scientific_lookup_builds_master_index_only_once():
     assert tab._master_df.to_dict_calls == 0
 
 
+def test_previous_unspecified_korean_name_matches_only_by_scientific_name():
+    tab = _review_tab_without_ui()
+    tab._master_df = pd.DataFrame([
+        {"종고유ID": "1", "종학명정보ID": "", "국명": "국명미정", "학명": "Species alpha"},
+        {"종고유ID": "2", "종학명정보ID": "", "국명": "국명미정", "학명": "Species beta"},
+    ])
+    tab._ensure_master_loaded = lambda: tab._master_df
+
+    match = tab.match_master("국명미정", "Species beta")
+
+    assert tab.matched_species_id(match) == "2"
+
+
 def test_bulk_new_id_assignment_fills_only_rows_without_existing_id():
     app = QApplication.instance() or QApplication([])
 

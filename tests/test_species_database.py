@@ -30,6 +30,20 @@ def test_build_lookup_preview_search_and_read_only(tmp_path):
         db.execute("DELETE FROM species")
 
 
+@pytest.mark.parametrize("korean", ["국명미지정", "국명미정"])
+def test_unspecified_korean_name_forces_scientific_matching(tmp_path, korean):
+    first = frame(korean=korean, scientific="Species alpha")
+    second = frame(korean=korean, scientific="Species beta")
+    second.loc[0, ["종학명정보ID", "종고유ID"]] = ["12", "SP2"]
+    service = SpeciesMasterService(tmp_path / "species.sqlite")
+    service.build_database(pd.concat([first, second], ignore_index=True), service.path)
+
+    matches = service.find_matches(korean, "species beta")
+
+    assert [match["종고유ID"] for match in matches] == ["SP2"]
+    assert service.find_matches(korean, "") == []
+
+
 def test_atomic_install_rejects_bad_file_and_preserves_current(tmp_path):
     active = tmp_path / "active.sqlite"
     service = SpeciesMasterService(active)
